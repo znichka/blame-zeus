@@ -18483,5 +18483,29 @@
       ]
     ],
     "rejectedGroupCount": 13
+  },
+  {
+    "batchLabel": "p5-track-b13-backfill",
+    "date": "2026-08-01T13:57:00.094556+00:00",
+    "keys": [],
+    "groupCount": 0,
+    "rationale": "Stage P5 Track B13: mechanical rejection-reason backfill for existing tier-2 rows. reversed_direction typed by A14/A15 detection logic; malformed_subject by subject-placeholder check; all others unclassified_legacy (F5's opening balance).",
+    "b13": {
+      "total_tier2": 639,
+      "already_typed_before_run": 0,
+      "typed": {
+        "reversed_direction": 288,
+        "malformed_subject": 0,
+        "unclassified_legacy": 351
+      },
+      "f5_opening_balance": 351,
+      "unclassified_queue_reachability": {
+        "passages_total": 88,
+        "passages_queue_returns": 72,
+        "rows_queue_returns": 106,
+        "passages_stranded": 16,
+        "rows_stranded": 245
+      }
+    }
   }
 ]

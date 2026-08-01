@@ -261,7 +261,8 @@
     "claim_value": "child of Clymene",
     "source_id": "hesiod-theogony",
     "passage_ref": "507-557",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Coeus",
@@ -317,7 +318,8 @@
     "claim_value": "child of Priam",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.12.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Hyperion",
@@ -493,7 +495,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "2.84-2.108",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Cronus",
@@ -501,7 +504,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "5.864-5.907",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Cronus",
@@ -509,7 +513,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "8.469-8.511",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Cronus",
@@ -517,7 +522,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "9.222-9.259",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Cronus",
@@ -525,7 +531,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "11.56-11.83",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Cronus",
@@ -533,7 +540,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "12.442-13.16",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Cronus",
@@ -541,7 +549,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "16.816-16.862",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Cronus",
@@ -549,7 +558,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "18.97-18.144",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Cronus",
@@ -557,7 +567,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "24.200-24.246",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Cronus",
@@ -565,7 +576,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-odyssey",
     "passage_ref": "1.44-1.95",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Cronus",
@@ -573,7 +585,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-odyssey",
     "passage_ref": "12.374-12.425",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Cronus",
@@ -581,7 +594,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-odyssey",
     "passage_ref": "19.47-19.88",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Cronus",
@@ -589,7 +603,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-odyssey",
     "passage_ref": "24.496-24.544",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Cronus",
@@ -845,7 +860,8 @@
     "claim_value": "child of Nereus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Dione",
@@ -885,7 +901,8 @@
     "claim_value": "killed by Cronus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.1.1-1.1.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Cronus",
@@ -1453,7 +1470,8 @@
     "claim_value": "child of Busiris",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.5.11",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Poseidon",
@@ -1461,7 +1479,8 @@
     "claim_value": "child of Nauplius",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.7.4-2.7.6",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Poseidon",
@@ -1469,7 +1488,8 @@
     "claim_value": "child of Periclymenus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.6.8-3.7.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Poseidon",
@@ -1565,7 +1585,8 @@
     "claim_value": "child of Sarpedon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.4.6-E.5.4",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Zeus",
@@ -1573,7 +1594,8 @@
     "claim_value": "child of Athena",
     "source_id": "hesiod-theogony",
     "passage_ref": "1-52",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Zeus",
@@ -1581,7 +1603,8 @@
     "claim_value": "child of Muses",
     "source_id": "hesiod-theogony",
     "passage_ref": "1-52",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Zeus",
@@ -1645,7 +1668,8 @@
     "claim_value": "child of Hermes",
     "source_id": "hesiod-homeric-hymns",
     "passage_ref": "4.260-4.303",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Zeus",
@@ -1661,7 +1685,8 @@
     "claim_value": "child of Athena",
     "source_id": "hesiod-homeric-hymns",
     "passage_ref": "5.7-5.52",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Zeus",
@@ -1669,7 +1694,8 @@
     "claim_value": "child of Aphrodite",
     "source_id": "hesiod-homeric-hymns",
     "passage_ref": "5.155-5.201",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Zeus",
@@ -1709,7 +1735,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "2.369-2.393",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Zeus",
@@ -1741,7 +1768,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "4.148-4.191",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Zeus",
@@ -1749,7 +1777,8 @@
     "claim_value": "child of Aphrodite",
     "source_id": "homer-iliad",
     "passage_ref": "5.121-5.165",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Zeus",
@@ -1757,7 +1786,8 @@
     "claim_value": "child of Heracles",
     "source_id": "homer-iliad",
     "passage_ref": "5.381-5.425",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Zeus",
@@ -1765,7 +1795,8 @@
     "claim_value": "child of Sarpedon",
     "source_id": "homer-iliad",
     "passage_ref": "5.607-5.654",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Zeus",
@@ -1773,7 +1804,8 @@
     "claim_value": "child of Athena",
     "source_id": "homer-iliad",
     "passage_ref": "5.733-5.777",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Zeus",
@@ -1797,7 +1829,8 @@
     "claim_value": "child of Athena",
     "source_id": "homer-iliad",
     "passage_ref": "5.864-5.907",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Zeus",
@@ -1885,7 +1918,8 @@
     "claim_value": "child of Hephaestus",
     "source_id": "homer-iliad",
     "passage_ref": "14.312-14.360",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Zeus",
@@ -1941,7 +1975,8 @@
     "claim_value": "child of Aphrodite",
     "source_id": "homer-iliad",
     "passage_ref": "21.382-21.422",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Zeus",
@@ -1949,7 +1984,8 @@
     "claim_value": "child of Athena",
     "source_id": "homer-iliad",
     "passage_ref": "21.382-21.422",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Zeus",
@@ -1981,7 +2017,8 @@
     "claim_value": "child of Athena",
     "source_id": "homer-odyssey",
     "passage_ref": "1.230-1.279",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Zeus",
@@ -1997,7 +2034,8 @@
     "claim_value": "child of Athena",
     "source_id": "homer-odyssey",
     "passage_ref": "3.356-3.403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Zeus",
@@ -2013,7 +2051,8 @@
     "claim_value": "child of Athena",
     "source_id": "homer-odyssey",
     "passage_ref": "4.715-4.757",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Zeus",
@@ -2021,7 +2060,8 @@
     "claim_value": "child of Athena",
     "source_id": "homer-odyssey",
     "passage_ref": "6.211-6.250",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Zeus",
@@ -2053,7 +2093,8 @@
     "claim_value": "child of Nymphs of the fountain",
     "source_id": "homer-odyssey",
     "passage_ref": "17.197-17.246",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Zeus",
@@ -2085,7 +2126,8 @@
     "claim_value": "child of Athena",
     "source_id": "homer-odyssey",
     "passage_ref": "24.496-24.544",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Zeus",
@@ -2605,7 +2647,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Asia",
@@ -2613,7 +2656,8 @@
     "claim_value": "child of Tethys",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Asia",
@@ -2621,7 +2665,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Asia",
@@ -2629,7 +2674,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Styx",
@@ -2685,7 +2731,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Electra",
@@ -2693,7 +2740,8 @@
     "claim_value": "child of Tethys",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Electra",
@@ -2701,7 +2749,8 @@
     "claim_value": "child of Polyxo",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Electra",
@@ -2749,7 +2798,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Electra",
@@ -2757,7 +2807,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Electra",
@@ -2765,7 +2816,8 @@
     "claim_value": "daughter of deep-flowing Ocean",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Doris",
@@ -2813,7 +2865,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eurynome",
@@ -2821,7 +2874,8 @@
     "claim_value": "child of Tethys",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eurynome",
@@ -2829,7 +2883,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eurynome",
@@ -2837,7 +2892,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eurynome",
@@ -3101,7 +3157,8 @@
     "claim_value": "child of Circe",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "14.1-14.39",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Moon",
@@ -3173,7 +3230,8 @@
     "claim_value": "child of Lycaon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.8.1-3.8.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Pallas",
@@ -3437,7 +3495,8 @@
     "claim_value": "child of Iapetus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menoetius",
@@ -3445,7 +3504,8 @@
     "claim_value": "child of Asia",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menoetius",
@@ -3477,7 +3537,8 @@
     "claim_value": "child of Patroclus",
     "source_id": "homer-iliad",
     "passage_ref": "1.292-1.324",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Menoetius",
@@ -3485,7 +3546,8 @@
     "claim_value": "child of Patroclus",
     "source_id": "homer-iliad",
     "passage_ref": "9.205-9.221",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Menoetius",
@@ -3493,7 +3555,8 @@
     "claim_value": "child of Patroclus",
     "source_id": "homer-iliad",
     "passage_ref": "11.575-11.615",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Menoetius",
@@ -3517,7 +3580,8 @@
     "claim_value": "child of Patroclus",
     "source_id": "homer-iliad",
     "passage_ref": "16.548-16.592",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Menoetius",
@@ -3525,7 +3589,8 @@
     "claim_value": "child of Patroclus",
     "source_id": "homer-iliad",
     "passage_ref": "17.491-17.539",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Menoetius",
@@ -3533,7 +3598,8 @@
     "claim_value": "child of Patroclus",
     "source_id": "homer-iliad",
     "passage_ref": "18.1-18.49",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Menoetius",
@@ -3685,7 +3751,8 @@
     "claim_value": "child of Dawn",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Winds",
@@ -3693,7 +3760,8 @@
     "claim_value": "child of Astraeus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Stars",
@@ -3701,7 +3769,8 @@
     "claim_value": "child of Dawn",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Stars",
@@ -3709,7 +3778,8 @@
     "claim_value": "child of Astraeus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Hecate",
@@ -3789,7 +3859,8 @@
     "claim_value": "child of Pallas",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Victory",
@@ -3797,7 +3868,8 @@
     "claim_value": "child of Styx",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Victory",
@@ -3813,7 +3885,8 @@
     "claim_value": "child of Pallas",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Dominion",
@@ -3821,7 +3894,8 @@
     "claim_value": "child of Styx",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Emulation",
@@ -3829,7 +3903,8 @@
     "claim_value": "child of Pallas",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Emulation",
@@ -3837,7 +3912,8 @@
     "claim_value": "child of Styx",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Violence",
@@ -3845,7 +3921,8 @@
     "claim_value": "child of Pallas",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Violence",
@@ -3853,7 +3930,8 @@
     "claim_value": "child of Styx",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Phorcys",
@@ -3885,7 +3963,8 @@
     "claim_value": "child of Sea",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Phorcys",
@@ -3893,7 +3972,8 @@
     "claim_value": "child of Earth",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Phorcys",
@@ -3989,7 +4069,8 @@
     "claim_value": "child of Thetis",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.4.4-3.5.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Nereus",
@@ -4005,7 +4086,8 @@
     "claim_value": "child of Thetis",
     "source_id": "hesiod-homeric-hymns",
     "passage_ref": "3.294-3.339",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Nereus",
@@ -4037,7 +4119,8 @@
     "claim_value": "child of Nereus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ceto",
@@ -4149,7 +4232,8 @@
     "claim_value": "child of Thaumas",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Aello",
@@ -4157,7 +4241,8 @@
     "claim_value": "child of Electra",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Aello",
@@ -4165,7 +4250,8 @@
     "claim_value": "child of Thaumas",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Aello",
@@ -4173,7 +4259,8 @@
     "claim_value": "child of Electra",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ocypete",
@@ -4181,7 +4268,8 @@
     "claim_value": "child of Thaumas",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ocypete",
@@ -4189,7 +4277,8 @@
     "claim_value": "child of Electra",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ocypete",
@@ -4197,7 +4286,8 @@
     "claim_value": "child of Pieria",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Phorcides",
@@ -4205,7 +4295,8 @@
     "claim_value": "child of Phorcys",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Phorcides",
@@ -4213,7 +4304,8 @@
     "claim_value": "child of Ceto",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Gorgons",
@@ -4221,7 +4313,8 @@
     "claim_value": "child of Phorcys",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Gorgons",
@@ -4229,7 +4322,8 @@
     "claim_value": "child of Ceto",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Gorgons",
@@ -4357,7 +4451,8 @@
     "claim_value": "child of Nereus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Erato (Nereid)",
@@ -4365,7 +4460,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Erato (Nereid)",
@@ -4373,7 +4469,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Sao",
@@ -4669,7 +4766,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Actaea (Nereid)",
@@ -4677,7 +4775,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Hippothoe (Nereid)",
@@ -4693,7 +4792,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Hippothoe (Nereid)",
@@ -4701,7 +4801,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Lysianassa (Nereid)",
@@ -4717,7 +4818,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Lysianassa (Nereid)",
@@ -4725,7 +4827,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Cymo",
@@ -4829,7 +4932,8 @@
     "claim_value": "child of Nereus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Calypso",
@@ -4917,7 +5021,8 @@
     "claim_value": "child of Nereus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.2.1-1.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Autonoe (Nereid)",
@@ -4925,7 +5030,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Autonoe (Nereid)",
@@ -4933,7 +5039,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Melite",
@@ -5349,7 +5456,8 @@
     "claim_value": "married to Here",
     "source_id": "homer-odyssey",
     "passage_ref": "15.92-15.142",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Zeus",
@@ -6077,7 +6185,8 @@
     "claim_value": "child of Zeus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.3.1-1.3.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Thalia",
@@ -6085,7 +6194,8 @@
     "claim_value": "child of Eurynome",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.3.1-1.3.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Thalia",
@@ -6573,7 +6683,8 @@
     "claim_value": "child of Lycaon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.8.1-3.8.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Linus",
@@ -6621,7 +6732,8 @@
     "claim_value": "child of Orpheus",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "10.126-10.161",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Orpheus",
@@ -6629,7 +6741,8 @@
     "claim_value": "child of Calliope",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "10.126-10.161",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Orpheus",
@@ -6645,7 +6758,8 @@
     "claim_value": "Son of the Muse Calliope, addressed as 'my loved mother, Muse'.",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "10.126-10.161",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Orpheus",
@@ -6693,7 +6807,8 @@
     "claim_value": "killed by Eurydice",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.3.1-1.3.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eurydice",
@@ -7389,7 +7504,8 @@
     "claim_value": "child of Athena",
     "source_id": "homer-odyssey",
     "passage_ref": "1.96-1.124",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Athena",
@@ -8109,7 +8225,8 @@
     "claim_value": "child of Miletus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.1.2-3.1.4",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Apollo",
@@ -9045,7 +9162,8 @@
     "claim_value": "married to Medusa",
     "source_id": "hesiod-theogony",
     "passage_ref": "270-305",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Poseidon",
@@ -9421,7 +9539,8 @@
     "claim_value": "child of Ares",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.8-3.11.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ascalaphus",
@@ -9573,7 +9692,8 @@
     "claim_value": "killed by Artemis",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.7.4-1.7.8",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ephialtes",
@@ -9789,7 +9909,8 @@
     "claim_value": "child of Idomeneus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.3.13-E.3.19",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Deucalion",
@@ -9917,7 +10038,8 @@
     "claim_value": "some say Hellen's father was Zeus, not Deucalion",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.7.1-1.7.3",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Amphictyon",
@@ -10061,7 +10183,8 @@
     "claim_value": "child of Macar",
     "source_id": "hesiod-homeric-hymns",
     "passage_ref": "3.30-3.82",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Aeolus",
@@ -10077,7 +10200,8 @@
     "claim_value": "child of Aeolus",
     "source_id": "homer-odyssey",
     "passage_ref": "10.13-10.55",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Aeolus",
@@ -10085,7 +10209,8 @@
     "claim_value": "child of Hippotas",
     "source_id": "homer-odyssey",
     "passage_ref": "10.13-10.55",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Aeolus",
@@ -10117,7 +10242,8 @@
     "claim_value": "son of Hippotas",
     "source_id": "homer-odyssey",
     "passage_ref": "10.13-10.55",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Achaeus",
@@ -10253,7 +10379,8 @@
     "claim_value": "child of Glaucus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.3.1-2.4.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Sisyphus",
@@ -10389,7 +10516,8 @@
     "claim_value": "child of Aphareus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.4-3.10.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Perieres",
@@ -10397,7 +10525,8 @@
     "claim_value": "child of Leucippus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.4-3.10.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Perieres",
@@ -10405,7 +10534,8 @@
     "claim_value": "child of Oebalus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.4-3.10.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Perieres",
@@ -10413,7 +10543,8 @@
     "claim_value": "child of Borus",
     "source_id": "homer-iliad",
     "passage_ref": "16.155-16.197",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Perieres",
@@ -10837,7 +10968,8 @@
     "claim_value": "child of Ceyx",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "11.444-11.473",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ceyx",
@@ -10845,7 +10977,8 @@
     "claim_value": "child of Morning Star",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "11.444-11.473",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ceyx",
@@ -10861,7 +10994,8 @@
     "claim_value": "son of the Morning Star",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "11.444-11.473",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Zeus",
@@ -10869,7 +11003,8 @@
     "claim_value": "killed by Alcyone",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.7.4-1.7.8",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Zeus",
@@ -10965,7 +11100,8 @@
     "claim_value": "child of Lycaon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.8.1-3.8.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Nireus",
@@ -11157,7 +11293,8 @@
     "claim_value": "child of Poseidon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.7.4-1.7.8",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ephialtes",
@@ -11165,7 +11302,8 @@
     "claim_value": "child of Iphimedia",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.7.4-1.7.8",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ephialtes",
@@ -11381,7 +11519,8 @@
     "claim_value": "child of Echeclus",
     "source_id": "homer-iliad",
     "passage_ref": "20.455-20.489",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Agenor",
@@ -11413,7 +11552,8 @@
     "claim_value": "child of Pleuron",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.7.4-1.7.8",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Sterope",
@@ -11421,7 +11561,8 @@
     "claim_value": "child of Xanthippe",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.7.4-1.7.8",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Sterope",
@@ -11429,7 +11570,8 @@
     "claim_value": "child of Porthaon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.7.9-1.8.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Sterope",
@@ -11437,7 +11579,8 @@
     "claim_value": "child of Euryte",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.7.9-1.8.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Sterope",
@@ -11509,7 +11652,8 @@
     "claim_value": "child of Calydon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.7.4-1.7.8",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Epicaste",
@@ -11517,7 +11661,8 @@
     "claim_value": "child of Aeolia",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.7.4-1.7.8",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Epicaste",
@@ -11701,7 +11846,8 @@
     "claim_value": "child of Idas",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.7.4-1.7.8",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Idas",
@@ -11709,7 +11855,8 @@
     "claim_value": "child of Aphareus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.7.4-1.7.8",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Idas",
@@ -11949,7 +12096,8 @@
     "claim_value": "child of Thestius",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.7.9-1.8.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eurypylus (son of Thestius)",
@@ -11957,7 +12105,8 @@
     "claim_value": "child of Eurythemis",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.7.9-1.8.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Oeneus",
@@ -11981,7 +12130,8 @@
     "claim_value": "child of Tydeus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.6.1-3.6.3",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Oeneus",
@@ -11989,7 +12139,8 @@
     "claim_value": "child of Meleager",
     "source_id": "homer-iliad",
     "passage_ref": "9.529-9.549",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Oeneus",
@@ -12021,7 +12172,8 @@
     "claim_value": "child of Porthaon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.7.9-1.8.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Agrius",
@@ -12029,7 +12181,8 @@
     "claim_value": "child of Euryte",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.7.9-1.8.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Agrius",
@@ -12605,7 +12758,8 @@
     "claim_value": "child of Lycurgus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.4.4-3.5.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Dryas",
@@ -12637,7 +12791,8 @@
     "claim_value": "child of Argyphia",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Lynceus",
@@ -12645,7 +12800,8 @@
     "claim_value": "child of Egyptus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Lynceus",
@@ -13269,7 +13425,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "1.292-1.324",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Peleus",
@@ -13277,7 +13434,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "2.729-2.779",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Peleus",
@@ -13293,7 +13451,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "9.222-9.259",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Peleus",
@@ -13309,7 +13468,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "17.169-17.208",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Peleus",
@@ -13325,7 +13485,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "17.673-17.714",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Peleus",
@@ -13333,7 +13494,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "18.1-18.49",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Peleus",
@@ -13341,7 +13503,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "18.202-18.242",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Peleus",
@@ -13357,7 +13520,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "18.243-18.283",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Peleus",
@@ -13365,7 +13529,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "20.292-20.339",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Peleus",
@@ -13373,7 +13538,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "20.490-21.33",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Peleus",
@@ -13381,7 +13547,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "21.136-21.181",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Peleus",
@@ -13405,7 +13572,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "23.35-23.53",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Peleus",
@@ -13413,7 +13581,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "23.54-23.98",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Peleus",
@@ -13421,7 +13590,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "24.440-24.484",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Peleus",
@@ -13429,7 +13599,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "24.525-24.570",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Peleus",
@@ -13437,7 +13608,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-odyssey",
     "passage_ref": "8.46-8.82",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Peleus",
@@ -13557,7 +13729,8 @@
     "claim_value": "child of Ajax",
     "source_id": "homer-iliad",
     "passage_ref": "6.1-6.50",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Telamon",
@@ -13565,7 +13738,8 @@
     "claim_value": "child of Ajax",
     "source_id": "homer-iliad",
     "passage_ref": "10.564-11.14",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Telamon",
@@ -13573,7 +13747,8 @@
     "claim_value": "child of Ajax",
     "source_id": "homer-iliad",
     "passage_ref": "11.575-11.615",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Telamon",
@@ -13589,7 +13764,8 @@
     "claim_value": "child of Teucer",
     "source_id": "homer-iliad",
     "passage_ref": "13.169-13.205",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Telamon",
@@ -13597,7 +13773,8 @@
     "claim_value": "child of Ajax",
     "source_id": "homer-iliad",
     "passage_ref": "15.281-15.327",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Telamon",
@@ -13605,7 +13782,8 @@
     "claim_value": "child of Teucer",
     "source_id": "homer-iliad",
     "passage_ref": "15.429-15.470",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Telamon",
@@ -13613,7 +13791,8 @@
     "claim_value": "child of Ajax",
     "source_id": "homer-iliad",
     "passage_ref": "15.429-15.470",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Telamon",
@@ -13629,7 +13808,8 @@
     "claim_value": "child of Ajax",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "13.1-13.42",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Telamon",
@@ -13645,7 +13825,8 @@
     "claim_value": "child of Ajax",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "13.313-13.349",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Telamon",
@@ -13773,7 +13954,8 @@
     "claim_value": "child of Amphilochus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.6.8-3.7.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Amphiaraus",
@@ -13789,7 +13971,8 @@
     "claim_value": "child of Oecles",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "8.281-8.328",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Cleopatra",
@@ -14165,7 +14348,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.6.8-3.7.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14173,7 +14357,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.3.6-E.3.12",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14181,7 +14366,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "4.356-4.400",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14189,7 +14375,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "5.121-5.165",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14197,7 +14384,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "5.217-5.250",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14205,7 +14393,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "5.251-5.296",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14213,7 +14402,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "5.334-5.380",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14221,7 +14411,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "5.381-5.425",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14229,7 +14420,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "5.426-5.469",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14237,7 +14429,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "5.560-5.606",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14253,7 +14446,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "5.825-5.863",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14261,7 +14455,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "5.864-5.907",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14269,7 +14464,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "6.119-6.155",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14277,7 +14473,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "7.132-7.180",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14285,7 +14482,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "8.512-8.552",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14293,7 +14491,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "9.50-9.88",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14301,7 +14500,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "10.272-10.312",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14317,7 +14517,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "10.564-11.14",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14325,7 +14526,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "11.336-11.367",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14333,7 +14535,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "11.655-11.695",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14341,7 +14544,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "14.27-14.63",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14357,7 +14561,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "21.382-21.422",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tydeus",
@@ -14677,7 +14882,8 @@
     "claim_value": "child of Diomedes",
     "source_id": "homer-iliad",
     "passage_ref": "19.12-19.53",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Diomedes",
@@ -15221,7 +15427,8 @@
     "claim_value": "child of Lycaon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.8.1-3.8.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Prothous",
@@ -15325,7 +15532,8 @@
     "claim_value": "killed by Dolon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.3.34-E.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Diomedes",
@@ -15333,7 +15541,8 @@
     "claim_value": "killed by Rhesus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.3.34-E.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Diomedes",
@@ -16093,7 +16302,8 @@
     "claim_value": "child of Bellerophon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.3.1-2.4.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Glaucus",
@@ -16285,7 +16495,8 @@
     "claim_value": "daughter of Phorbas",
     "source_id": "homer-iliad",
     "passage_ref": "9.643-9.675",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Asterodia",
@@ -16677,7 +16888,8 @@
     "claim_value": "child of Penelope",
     "source_id": "homer-odyssey",
     "passage_ref": "2.15-2.59",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Icarius",
@@ -16685,7 +16897,8 @@
     "claim_value": "child of Penelope",
     "source_id": "homer-odyssey",
     "passage_ref": "16.406-16.447",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Icarius",
@@ -16693,7 +16906,8 @@
     "claim_value": "child of Penelope",
     "source_id": "homer-odyssey",
     "passage_ref": "18.250-18.289",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tyro",
@@ -16749,7 +16963,8 @@
     "claim_value": "child of Acastus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.9.26-1.9.27",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Pelias",
@@ -16797,7 +17012,8 @@
     "claim_value": "child of Nestor",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.3.6-E.3.12",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Neleus",
@@ -16805,7 +17021,8 @@
     "claim_value": "child of Nestor",
     "source_id": "homer-iliad",
     "passage_ref": "11.655-11.695",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Neleus",
@@ -16813,7 +17030,8 @@
     "claim_value": "child of Nestor",
     "source_id": "homer-iliad",
     "passage_ref": "14.27-14.63",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Neleus",
@@ -16821,7 +17039,8 @@
     "claim_value": "child of Nestor",
     "source_id": "homer-iliad",
     "passage_ref": "23.301-23.348",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Neleus",
@@ -17037,7 +17256,8 @@
     "claim_value": "child of Thrasymedes",
     "source_id": "homer-iliad",
     "passage_ref": "9.50-9.88",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Nestor",
@@ -17085,7 +17305,8 @@
     "claim_value": "child of Thrasymedes",
     "source_id": "homer-iliad",
     "passage_ref": "13.833-14.26",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Nestor",
@@ -17197,7 +17418,8 @@
     "claim_value": "child of Polycaste",
     "source_id": "homer-odyssey",
     "passage_ref": "3.447-3.477",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Nestor",
@@ -17461,7 +17683,8 @@
     "claim_value": "child of Poseidon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.9.8-1.9.11",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Periclymenus",
@@ -17517,7 +17740,8 @@
     "claim_value": "child of Nestor",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.3.6-E.3.12",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Chloris",
@@ -17629,7 +17853,8 @@
     "claim_value": "child of Anaxibia daughter of Cratieus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.9.8-1.9.11",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Polycaste",
@@ -17669,7 +17894,8 @@
     "claim_value": "child of Anaxibia daughter of Cratieus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.9.8-1.9.11",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Stratichus",
@@ -18133,7 +18359,8 @@
     "claim_value": "child of Mestor",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Hippothoe",
@@ -18141,7 +18368,8 @@
     "claim_value": "child of Lysidice",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Alcestis",
@@ -18317,7 +18545,8 @@
     "claim_value": "child of Admetus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.4-3.10.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Pheres",
@@ -18525,7 +18754,8 @@
     "claim_value": "child of Adrastus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.6.1-3.6.3",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Talaus",
@@ -18541,7 +18771,8 @@
     "claim_value": "child of Mecisteus",
     "source_id": "homer-iliad",
     "passage_ref": "23.676-23.707",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Lysimache",
@@ -18613,7 +18844,8 @@
     "claim_value": "child of Aegialeus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.6.8-3.7.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Adrastus",
@@ -18717,7 +18949,8 @@
     "claim_value": "child of Euryalus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.6.8-3.7.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Mecisteus",
@@ -18725,7 +18958,8 @@
     "claim_value": "child of Lycaon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.8.1-3.8.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Mecisteus",
@@ -19205,7 +19439,8 @@
     "claim_value": "child of Antiochus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.8.3-2.8.4",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Heracles",
@@ -19213,7 +19448,8 @@
     "claim_value": "child of Heracles",
     "source_id": "hesiod-theogony",
     "passage_ref": "306-345",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Heracles",
@@ -19261,7 +19497,8 @@
     "claim_value": "child of Tlepolemus",
     "source_id": "homer-iliad",
     "passage_ref": "5.607-5.654",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Heracles",
@@ -19669,7 +19906,8 @@
     "claim_value": "child of Odysseus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.8-3.11.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laertes",
@@ -19677,7 +19915,8 @@
     "claim_value": "child of Odysseus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.3.6-E.3.12",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laertes",
@@ -19701,7 +19940,8 @@
     "claim_value": "child of Odysseus",
     "source_id": "homer-odyssey",
     "passage_ref": "1.156-1.193",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laertes",
@@ -19717,7 +19957,8 @@
     "claim_value": "child of Odysseus",
     "source_id": "homer-odyssey",
     "passage_ref": "10.388-10.438",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laertes",
@@ -19725,7 +19966,8 @@
     "claim_value": "child of Odysseus",
     "source_id": "homer-odyssey",
     "passage_ref": "10.487-10.502",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laertes",
@@ -19733,7 +19975,8 @@
     "claim_value": "child of Odysseus",
     "source_id": "homer-odyssey",
     "passage_ref": "10.503-10.549",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laertes",
@@ -19741,7 +19984,8 @@
     "claim_value": "child of Odysseus",
     "source_id": "homer-odyssey",
     "passage_ref": "12.374-12.425",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laertes",
@@ -19749,7 +19993,8 @@
     "claim_value": "child of Odysseus",
     "source_id": "homer-odyssey",
     "passage_ref": "16.68-16.111",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laertes",
@@ -19765,7 +20010,8 @@
     "claim_value": "child of Odysseus",
     "source_id": "homer-odyssey",
     "passage_ref": "16.448-17.15",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laertes",
@@ -19773,7 +20019,8 @@
     "claim_value": "child of Odysseus",
     "source_id": "homer-odyssey",
     "passage_ref": "18.1-18.49",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laertes",
@@ -19781,7 +20028,8 @@
     "claim_value": "child of Odysseus",
     "source_id": "homer-odyssey",
     "passage_ref": "19.164-19.202",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laertes",
@@ -19789,7 +20037,8 @@
     "claim_value": "child of Odysseus",
     "source_id": "homer-odyssey",
     "passage_ref": "19.248-19.299",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laertes",
@@ -19797,7 +20046,8 @@
     "claim_value": "child of Odysseus",
     "source_id": "homer-odyssey",
     "passage_ref": "20.275-20.319",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laertes",
@@ -19805,7 +20055,8 @@
     "claim_value": "child of Odysseus",
     "source_id": "homer-odyssey",
     "passage_ref": "23.344-23.366",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laertes",
@@ -19813,7 +20064,8 @@
     "claim_value": "child of Odysseus",
     "source_id": "homer-odyssey",
     "passage_ref": "24.219-24.255",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laertes",
@@ -19829,7 +20081,8 @@
     "claim_value": "child of Odysseus",
     "source_id": "homer-odyssey",
     "passage_ref": "24.496-24.544",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laertes",
@@ -19973,7 +20226,8 @@
     "claim_value": "child of Hippocoon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.4-3.10.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eurytus",
@@ -20125,7 +20379,8 @@
     "claim_value": "child of Alector",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.8-3.11.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Leitus",
@@ -20205,7 +20460,8 @@
     "claim_value": "child of Ares",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.8-3.11.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ialmenus",
@@ -20245,7 +20501,8 @@
     "claim_value": "child of Hypsipyle",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.9.17-1.9.20",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Thoas",
@@ -20253,7 +20510,8 @@
     "claim_value": "child of Icarius",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.4-3.10.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Thoas",
@@ -20557,7 +20815,8 @@
     "claim_value": "child of Lycaon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.8.1-3.8.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Phineus",
@@ -20741,7 +21000,8 @@
     "claim_value": "killed by Medea",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "1.9.24-1.9.25",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Medea",
@@ -20749,7 +21009,8 @@
     "claim_value": "killed by Medea",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "7.391-7.424",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Alcinous",
@@ -20909,7 +21170,8 @@
     "claim_value": "child of Ilus",
     "source_id": "homer-odyssey",
     "passage_ref": "1.230-1.279",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Medus",
@@ -21525,7 +21787,8 @@
     "claim_value": "child of Lynceus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Egyptus",
@@ -21541,7 +21804,8 @@
     "claim_value": "child of Argyphia",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Proteus (son of Egyptus)",
@@ -21549,7 +21813,8 @@
     "claim_value": "child of Egyptus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Daiphron",
@@ -21605,7 +21870,8 @@
     "claim_value": "child of Europe",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Agave (Danaid)",
@@ -21613,7 +21879,8 @@
     "claim_value": "child of Danaus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Scaea",
@@ -21653,7 +21920,8 @@
     "claim_value": "child of Egyptus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Sthenelus",
@@ -21661,7 +21929,8 @@
     "claim_value": "child of Tyria",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Sthenelus",
@@ -21669,7 +21938,8 @@
     "claim_value": "child of Perseus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Sthenelus",
@@ -21693,7 +21963,8 @@
     "claim_value": "child of Capaneus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.8-3.11.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Sthenelus",
@@ -21717,7 +21988,8 @@
     "claim_value": "child of Sthenelus",
     "source_id": "homer-iliad",
     "passage_ref": "5.297-5.333",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Sthenelus",
@@ -21781,7 +22053,8 @@
     "claim_value": "son of Capaneus",
     "source_id": "homer-iliad",
     "passage_ref": "5.297-5.333",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Sthenelus",
@@ -21933,7 +22206,8 @@
     "claim_value": "child of Danaus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Autonoe (Danaid)",
@@ -21941,7 +22215,8 @@
     "claim_value": "child of Polyxo",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Periphas (son of Egyptus)",
@@ -21949,7 +22224,8 @@
     "claim_value": "child of Egyptus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Periphas (son of Egyptus)",
@@ -21957,7 +22233,8 @@
     "claim_value": "child of Gorgo",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Lampus",
@@ -22005,7 +22282,8 @@
     "claim_value": "child of Danaus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Actaea (Danaid)",
@@ -22013,7 +22291,8 @@
     "claim_value": "child of Pieria",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Idas (son of Egyptus)",
@@ -22021,7 +22300,8 @@
     "claim_value": "child of Egyptus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Idas (son of Egyptus)",
@@ -22029,7 +22309,8 @@
     "claim_value": "child of Hephaestine",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.1.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Hippocorystes",
@@ -23045,7 +23326,8 @@
     "claim_value": "killed by Zeus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.8.1-3.8.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Phineus",
@@ -23101,7 +23383,8 @@
     "claim_value": "child of Perseus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Perses (son of Perseus)",
@@ -23109,7 +23392,8 @@
     "claim_value": "child of Andromeda",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Alcaeus",
@@ -23205,7 +23489,8 @@
     "claim_value": "child of Alcaeus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Amphitryon",
@@ -23213,7 +23498,8 @@
     "claim_value": "child of Astydamia",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Amphitryon",
@@ -23221,7 +23507,8 @@
     "claim_value": "child of Laonome",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Amphitryon",
@@ -23229,7 +23516,8 @@
     "claim_value": "child of Hipponome",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Amphitryon",
@@ -23245,7 +23533,8 @@
     "claim_value": "son of Alcaeus and Astydamia, daughter of Pelops",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Amphitryon",
@@ -23253,7 +23542,8 @@
     "claim_value": "some say son of Alcaeus and Laonome, daughter of Guneus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Amphitryon",
@@ -23261,7 +23551,8 @@
     "claim_value": "others say son of Alcaeus and Hipponome, daughter of Menoeceus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Anaxo",
@@ -23301,7 +23592,8 @@
     "claim_value": "daughter of Alcaeus and Astydamia, daughter of Pelops",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Anaxo",
@@ -23309,7 +23601,8 @@
     "claim_value": "some say daughter of Alcaeus and Laonome, daughter of Guneus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Anaxo",
@@ -23317,7 +23610,8 @@
     "claim_value": "others say daughter of Alcaeus and Hipponome, daughter of Menoeceus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Taphius",
@@ -23357,7 +23651,8 @@
     "claim_value": "child of Pterelaus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Chromius",
@@ -23405,7 +23700,8 @@
     "claim_value": "child of Pterelaus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Antiochus",
@@ -23413,7 +23709,8 @@
     "claim_value": "child of Phylas",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.8.3-2.8.4",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Chersidamas",
@@ -23461,7 +23758,8 @@
     "claim_value": "child of Electryon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Amphimachus",
@@ -23557,7 +23855,8 @@
     "claim_value": "child of Sthenelus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Medusa",
@@ -23565,7 +23864,8 @@
     "claim_value": "child of Nicippe",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Medusa",
@@ -23573,7 +23873,8 @@
     "claim_value": "child of Priam",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.12.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Medusa",
@@ -23613,7 +23914,8 @@
     "claim_value": "child of Admete",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.5.9",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Eurystheus",
@@ -23669,7 +23971,8 @@
     "claim_value": "child of Agamemnon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.3.6-E.3.12",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23677,7 +23980,8 @@
     "claim_value": "child of Menelaus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.3.6-E.3.12",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23685,7 +23989,8 @@
     "claim_value": "child of Agamemnon",
     "source_id": "homer-iliad",
     "passage_ref": "1.292-1.324",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23693,7 +23998,8 @@
     "claim_value": "child of Agamemnon",
     "source_id": "homer-iliad",
     "passage_ref": "3.171-3.202",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23701,7 +24007,8 @@
     "claim_value": "child of Menelaus",
     "source_id": "homer-iliad",
     "passage_ref": "4.85-4.126",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23709,7 +24016,8 @@
     "claim_value": "child of Menelaus",
     "source_id": "homer-iliad",
     "passage_ref": "4.192-4.239",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23717,7 +24025,8 @@
     "claim_value": "child of Agamemnon",
     "source_id": "homer-iliad",
     "passage_ref": "4.401-4.445",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23725,7 +24034,8 @@
     "claim_value": "child of Menelaus",
     "source_id": "homer-iliad",
     "passage_ref": "5.29-5.75",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23733,7 +24043,8 @@
     "claim_value": "child of Menelaus",
     "source_id": "homer-iliad",
     "passage_ref": "5.560-5.606",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23741,7 +24052,8 @@
     "claim_value": "child of Menelaus",
     "source_id": "homer-iliad",
     "passage_ref": "6.1-6.50",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23749,7 +24061,8 @@
     "claim_value": "child of Agamemnon",
     "source_id": "homer-iliad",
     "passage_ref": "7.132-7.180",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23757,7 +24070,8 @@
     "claim_value": "child of Agamemnon",
     "source_id": "homer-iliad",
     "passage_ref": "9.222-9.259",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23765,7 +24079,8 @@
     "claim_value": "child of Agamemnon",
     "source_id": "homer-iliad",
     "passage_ref": "13.833-14.26",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23773,7 +24088,8 @@
     "claim_value": "child of Agamemnon",
     "source_id": "homer-iliad",
     "passage_ref": "14.27-14.63",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23781,7 +24097,8 @@
     "claim_value": "child of Menelaus",
     "source_id": "homer-odyssey",
     "passage_ref": "4.20-4.64",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23789,7 +24106,8 @@
     "claim_value": "child of Menelaus",
     "source_id": "homer-odyssey",
     "passage_ref": "4.155-4.202",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23797,7 +24115,8 @@
     "claim_value": "child of Menelaus",
     "source_id": "homer-odyssey",
     "passage_ref": "4.233-4.264",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23805,7 +24124,8 @@
     "claim_value": "child of Menelaus",
     "source_id": "homer-odyssey",
     "passage_ref": "4.315-4.350",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23813,7 +24133,8 @@
     "claim_value": "child of Agamemnon",
     "source_id": "homer-odyssey",
     "passage_ref": "9.231-9.280",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23821,7 +24142,8 @@
     "claim_value": "child of Agamemnon",
     "source_id": "homer-odyssey",
     "passage_ref": "13.416-13.429",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23829,7 +24151,8 @@
     "claim_value": "child of Menelaus",
     "source_id": "homer-odyssey",
     "passage_ref": "15.48-15.91",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23837,7 +24160,8 @@
     "claim_value": "child of Menelaus",
     "source_id": "homer-odyssey",
     "passage_ref": "17.107-17.149",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23845,7 +24169,8 @@
     "claim_value": "child of Agamemnon",
     "source_id": "homer-odyssey",
     "passage_ref": "24.85-24.119",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -23853,7 +24178,8 @@
     "claim_value": "child of Agamemnon",
     "source_id": "homer-odyssey",
     "passage_ref": "24.120-24.169",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Atreus",
@@ -24445,7 +24771,8 @@
     "claim_value": "child of Meges",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.3.6-E.3.12",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Phyleus",
@@ -24453,7 +24780,8 @@
     "claim_value": "child of Meges",
     "source_id": "homer-iliad",
     "passage_ref": "5.29-5.75",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Phyleus",
@@ -24461,7 +24789,8 @@
     "claim_value": "child of Meges",
     "source_id": "homer-iliad",
     "passage_ref": "13.685-13.722",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Phyleus",
@@ -24469,7 +24798,8 @@
     "claim_value": "child of Meges",
     "source_id": "homer-iliad",
     "passage_ref": "15.514-15.558",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Phyleus",
@@ -25533,7 +25863,8 @@
     "claim_value": "child of Eidothea",
     "source_id": "homer-odyssey",
     "passage_ref": "4.398-4.447",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Eurymedon",
@@ -25549,7 +25880,8 @@
     "claim_value": "killed by Eurymedon",
     "source_id": "homer-odyssey",
     "passage_ref": "7.46-7.76",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eurymedon",
@@ -25557,7 +25889,8 @@
     "claim_value": "Brought destruction on his insolent people, the Giants, and was himself destroyed",
     "source_id": "homer-odyssey",
     "passage_ref": "7.46-7.76",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Callirrhoe",
@@ -25885,7 +26218,8 @@
     "claim_value": "child of Emathion",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.5.11",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tithonus",
@@ -25917,7 +26251,8 @@
     "claim_value": "child of Memnon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.4.6-E.5.4",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tithonus",
@@ -26365,7 +26700,8 @@
     "claim_value": "child of Amphimachus",
     "source_id": "homer-iliad",
     "passage_ref": "13.169-13.205",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Cteatus",
@@ -26749,7 +27085,8 @@
     "claim_value": "child of Hypsenor",
     "source_id": "homer-iliad",
     "passage_ref": "13.402-13.444",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Deianira",
@@ -27197,7 +27534,8 @@
     "claim_value": "child of Eury...",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.7.8-2.8.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Capylus",
@@ -27573,7 +27911,8 @@
     "claim_value": "child of Hippomachus",
     "source_id": "homer-iliad",
     "passage_ref": "12.153-12.194",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Patroclus (son of Hercules)",
@@ -27981,7 +28320,8 @@
     "claim_value": "killed by Licymnius",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.8.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tlepolemus",
@@ -28037,7 +28377,8 @@
     "claim_value": "child of Tisamenus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.8.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Orestes",
@@ -28045,7 +28386,8 @@
     "claim_value": "child of Tisamenus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.8.3-2.8.4",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Orestes",
@@ -28189,7 +28531,8 @@
     "claim_value": "child of Oxylus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "2.8.3-2.8.4",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Andraemon",
@@ -29181,7 +29524,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "1.386-1.427",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Agamemnon",
@@ -29461,7 +29805,8 @@
     "claim_value": "child of Orestes",
     "source_id": "homer-odyssey",
     "passage_ref": "1.1-1.43",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Agamemnon",
@@ -30661,7 +31006,8 @@
     "claim_value": "child of Idomeneus",
     "source_id": "homer-iliad",
     "passage_ref": "12.108-12.152",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Idomeneus",
@@ -30669,7 +31015,8 @@
     "claim_value": "child of Deucalion",
     "source_id": "homer-iliad",
     "passage_ref": "12.108-12.152",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Idomeneus",
@@ -30709,7 +31056,8 @@
     "claim_value": "son of Deucalion",
     "source_id": "homer-iliad",
     "passage_ref": "12.108-12.152",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Idomeneus",
@@ -30805,7 +31153,8 @@
     "claim_value": "killed by Cadmus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.3.1-3.4.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Cadmus",
@@ -30949,7 +31298,8 @@
     "claim_value": "child of Dionysus",
     "source_id": "hesiod-homeric-hymns",
     "passage_ref": "6.1-7.31",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Semele",
@@ -32109,7 +32459,8 @@
     "claim_value": "child of Crocale",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "3.138-3.186",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Ismenus",
@@ -32149,7 +32500,8 @@
     "claim_value": "child of Niobe",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.5.6-3.5.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tantalus",
@@ -32237,7 +32589,8 @@
     "claim_value": "child of Polynices",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.6.1-3.6.3",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Oedipus",
@@ -32245,7 +32598,8 @@
     "claim_value": "child of Antigone",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.6.8-3.7.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Oedipus",
@@ -32269,7 +32623,8 @@
     "claim_value": "child of Maeon",
     "source_id": "homer-iliad",
     "passage_ref": "4.356-4.400",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Sphinx",
@@ -32301,7 +32656,8 @@
     "claim_value": "killed by Oedipus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.5.8-3.5.9",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Sphinx",
@@ -32517,7 +32873,8 @@
     "claim_value": "child of Amphiaraus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.6.1-3.6.3",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Oicles",
@@ -32605,7 +32962,8 @@
     "claim_value": "child of Eteoclus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.6.1-3.6.3",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Iphis",
@@ -32669,7 +33027,8 @@
     "claim_value": "child of Manto",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "6.129-6.164",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Astacus",
@@ -33293,7 +33652,8 @@
     "claim_value": "child of Lycaon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.8.1-3.8.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Bucolion",
@@ -33341,7 +33701,8 @@
     "claim_value": "child of Lycaon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.8.1-3.8.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Portheus",
@@ -33357,7 +33718,8 @@
     "claim_value": "child of Lycaon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.8.1-3.8.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Stymphalus",
@@ -33461,7 +33823,8 @@
     "claim_value": "killed by Zeus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.8.1-3.8.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Mecisteus",
@@ -33485,7 +33848,8 @@
     "claim_value": "killed by Zeus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.8.1-3.8.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Teleboas",
@@ -33693,7 +34057,8 @@
     "claim_value": "child of Elatus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.9.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Pereus",
@@ -33701,7 +34066,8 @@
     "claim_value": "child of Laodice",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.9.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Laodice",
@@ -33797,7 +34163,8 @@
     "claim_value": "child of Ancaeus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.9.2-3.10.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Lycurgus",
@@ -33853,7 +34220,8 @@
     "claim_value": "child of Hermes",
     "source_id": "hesiod-homeric-hymns",
     "passage_ref": "4.260-4.303",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Maia",
@@ -33997,7 +34365,8 @@
     "claim_value": "child of Myrtilus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.1.24-E.2.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Hermes",
@@ -34221,7 +34590,8 @@
     "claim_value": "child of Hermes",
     "source_id": "hesiod-homeric-hymns",
     "passage_ref": "28.1-30.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Hermes",
@@ -34597,7 +34967,8 @@
     "claim_value": "child of Perieres",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.4-3.10.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Pisus",
@@ -34669,7 +35040,8 @@
     "claim_value": "child of Machaon",
     "source_id": "homer-iliad",
     "passage_ref": "2.729-2.779",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Asclepius",
@@ -34677,7 +35049,8 @@
     "claim_value": "child of Machaon",
     "source_id": "homer-iliad",
     "passage_ref": "4.192-4.239",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Asclepius",
@@ -34685,7 +35058,8 @@
     "claim_value": "child of Machaon",
     "source_id": "homer-iliad",
     "passage_ref": "11.575-11.615",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Asclepius",
@@ -34693,7 +35067,8 @@
     "claim_value": "child of Machaon",
     "source_id": "homer-iliad",
     "passage_ref": "13.833-14.26",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Asclepius",
@@ -34877,7 +35252,8 @@
     "claim_value": "killed by Zeus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.4-3.10.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Apollo",
@@ -34949,7 +35325,8 @@
     "claim_value": "child of Tyndareus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.4-3.10.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Oebalus",
@@ -34957,7 +35334,8 @@
     "claim_value": "child of Hippocoon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.4-3.10.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Oebalus",
@@ -34965,7 +35343,8 @@
     "claim_value": "child of Icarius",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.4-3.10.7",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Oebalus",
@@ -35077,7 +35456,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "2.111-2.156",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Penelope",
@@ -35101,7 +35481,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "15.493-15.544",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Penelope",
@@ -35109,7 +35490,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "17.16-17.56",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Penelope",
@@ -35141,7 +35523,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "18.206-18.249",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Penelope",
@@ -36077,7 +36460,8 @@
     "claim_value": "child of Tyndareus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.8-3.11.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Helen",
@@ -36293,7 +36677,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "1.156-1.193",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36301,7 +36686,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "1.230-1.279",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36309,7 +36695,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "1.412-2.14",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36317,7 +36704,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "2.15-2.59",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36325,7 +36713,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "2.309-2.360",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36341,7 +36730,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "3.356-3.403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36357,7 +36747,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "4.113-4.154",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36365,7 +36756,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "4.675-4.714",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36373,7 +36765,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "4.715-4.757",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36389,7 +36782,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "4.808-4.839",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36397,7 +36791,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "5.1-5.49",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36517,7 +36912,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "14.121-14.164",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36541,7 +36937,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "15.1-15.47",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36549,7 +36946,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "15.48-15.91",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36557,7 +36955,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "15.301-15.350",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36589,7 +36988,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "15.493-15.544",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36597,7 +36997,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "16.36-16.67",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36605,7 +37006,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "16.68-16.111",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36629,7 +37031,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "16.240-16.265",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36645,7 +37048,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "16.308-16.357",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36653,7 +37057,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "16.406-16.447",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36661,7 +37066,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "16.448-17.15",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36669,7 +37075,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "17.57-17.106",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36693,7 +37100,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "17.380-17.423",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36701,7 +37109,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "17.512-17.559",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36709,7 +37118,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "18.50-18.87",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36725,7 +37135,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "19.47-19.88",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36749,7 +37160,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "20.22-20.53",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36757,7 +37169,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "20.102-20.143",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36765,7 +37178,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "20.275-20.319",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36773,7 +37187,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "20.320-20.370",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36781,7 +37196,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "21.181-21.220",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36797,7 +37213,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "21.311-21.353",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36805,7 +37222,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "21.354-21.403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36837,7 +37255,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "22.354-22.397",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36845,7 +37264,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "22.398-22.445",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36853,7 +37273,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "22.446-22.489",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36861,7 +37282,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "22.490-23.38",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36869,7 +37291,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "23.85-23.128",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36877,7 +37300,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "23.263-23.309",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36885,7 +37309,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "23.344-23.366",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -36917,7 +37342,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "24.496-24.544",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -37989,7 +38415,8 @@
     "claim_value": "child of Admetus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.8-3.11.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eumelus",
@@ -38181,7 +38608,8 @@
     "claim_value": "child of Coronus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.8-3.11.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Leonteus",
@@ -38373,7 +38801,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "7.206-7.243",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ajax",
@@ -38397,7 +38826,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "9.643-9.675",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ajax",
@@ -38533,7 +38963,8 @@
     "claim_value": "child of Ajax",
     "source_id": "homer-odyssey",
     "passage_ref": "11.538-11.581",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ajax",
@@ -38581,7 +39012,8 @@
     "claim_value": "sprung from Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "7.206-7.243",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ajax",
@@ -38613,7 +39045,8 @@
     "claim_value": "son of Telamon, sprung from Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "9.643-9.675",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ajax",
@@ -38637,7 +39070,8 @@
     "claim_value": "sprung from Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "11.456-11.488",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ajax",
@@ -38933,7 +39367,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "1.325-1.363",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Patroclus",
@@ -39165,7 +39600,8 @@
     "claim_value": "sprung from Zeus",
     "source_id": "homer-iliad",
     "passage_ref": "1.325-1.363",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Patroclus",
@@ -40061,7 +40497,8 @@
     "claim_value": "married to Helen",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.8-3.11.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menelaus",
@@ -40069,7 +40506,8 @@
     "claim_value": "married to Helen",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.2.15-E.3.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menelaus",
@@ -40077,7 +40515,8 @@
     "claim_value": "married to Helen",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.3.6-E.3.12",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menelaus",
@@ -40085,7 +40524,8 @@
     "claim_value": "married to Helen",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.6.23-E.6.29",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menelaus",
@@ -40109,7 +40549,8 @@
     "claim_value": "married to Helen",
     "source_id": "homer-iliad",
     "passage_ref": "3.245-3.291",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menelaus",
@@ -40117,7 +40558,8 @@
     "claim_value": "married to Helen",
     "source_id": "homer-iliad",
     "passage_ref": "3.292-3.339",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menelaus",
@@ -40125,7 +40567,8 @@
     "claim_value": "married to Helen",
     "source_id": "homer-iliad",
     "passage_ref": "3.381-3.420",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menelaus",
@@ -40133,7 +40576,8 @@
     "claim_value": "married to Helen",
     "source_id": "homer-iliad",
     "passage_ref": "4.1-4.49",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menelaus",
@@ -40141,7 +40585,8 @@
     "claim_value": "married to Helen",
     "source_id": "homer-iliad",
     "passage_ref": "7.354-7.402",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menelaus",
@@ -40149,7 +40594,8 @@
     "claim_value": "married to Helen",
     "source_id": "homer-iliad",
     "passage_ref": "13.601-13.642",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menelaus",
@@ -40165,7 +40611,8 @@
     "claim_value": "married to Helen",
     "source_id": "homer-odyssey",
     "passage_ref": "3.478-4.19",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menelaus",
@@ -40173,7 +40620,8 @@
     "claim_value": "married to Helen",
     "source_id": "homer-odyssey",
     "passage_ref": "4.65-4.112",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menelaus",
@@ -40181,7 +40629,8 @@
     "claim_value": "married to Helen",
     "source_id": "homer-odyssey",
     "passage_ref": "4.155-4.202",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menelaus",
@@ -40197,7 +40646,8 @@
     "claim_value": "married to Helen",
     "source_id": "homer-odyssey",
     "passage_ref": "4.538-4.586",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menelaus",
@@ -40205,7 +40655,8 @@
     "claim_value": "married to Helen",
     "source_id": "homer-odyssey",
     "passage_ref": "15.48-15.91",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menelaus",
@@ -40213,7 +40664,8 @@
     "claim_value": "married to Helen",
     "source_id": "homer-odyssey",
     "passage_ref": "15.92-15.142",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menelaus",
@@ -40221,7 +40673,8 @@
     "claim_value": "married to Helen",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "13.162-13.204",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menelaus",
@@ -40285,7 +40738,8 @@
     "claim_value": "child of Helen",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.10.8-3.11.1",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Hermione",
@@ -40501,7 +40955,8 @@
     "claim_value": "child of Idaea",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.15.3-3.15.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Dardanus",
@@ -40509,7 +40964,8 @@
     "claim_value": "child of Priam",
     "source_id": "homer-iliad",
     "passage_ref": "5.121-5.165",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Dardanus",
@@ -40869,7 +41325,8 @@
     "claim_value": "child of Aeneas",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.5.14-E.5.21",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Anchises",
@@ -41325,7 +41782,8 @@
     "claim_value": "killed by Athena",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.12.3-3.12.4",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Athena",
@@ -41349,7 +41807,8 @@
     "claim_value": "child of Bucolion",
     "source_id": "homer-iliad",
     "passage_ref": "6.1-6.50",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laomedon",
@@ -41357,7 +41816,8 @@
     "claim_value": "child of Lampus",
     "source_id": "homer-iliad",
     "passage_ref": "15.514-15.558",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Laomedon",
@@ -41397,7 +41857,8 @@
     "claim_value": "child of Peiraeus",
     "source_id": "homer-odyssey",
     "passage_ref": "15.493-15.544",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Clytius",
@@ -41645,7 +42106,8 @@
     "claim_value": "child of Arisbe",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.12.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Aesacus",
@@ -41653,7 +42115,8 @@
     "claim_value": "child of Priam",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.12.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Aesacus",
@@ -41749,7 +42212,8 @@
     "claim_value": "child of Hector",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "13.508-13.544",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Hecuba",
@@ -42853,7 +43317,8 @@
     "claim_value": "child of Priam",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.12.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Laodice (daughter of Priam)",
@@ -42861,7 +43326,8 @@
     "claim_value": "child of Hecuba",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.12.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Polyxena",
@@ -43053,7 +43519,8 @@
     "claim_value": "child of Priam",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.12.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Helenus",
@@ -43061,7 +43528,8 @@
     "claim_value": "child of Hecuba",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.12.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Helenus",
@@ -43309,7 +43777,8 @@
     "claim_value": "child of Priam",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.12.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Doryclus",
@@ -43429,7 +43898,8 @@
     "claim_value": "child of Priam",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.12.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Medesicaste",
@@ -43821,7 +44291,8 @@
     "claim_value": "child of Peleus",
     "source_id": "homer-iliad",
     "passage_ref": "18.428-18.477",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Aeacus",
@@ -44197,7 +44668,8 @@
     "claim_value": "child of Phaestus",
     "source_id": "homer-iliad",
     "passage_ref": "5.29-5.75",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Peleus",
@@ -44573,7 +45045,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "16.46-16.73",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Achilles",
@@ -44917,7 +45390,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "22.25-22.58",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Achilles",
@@ -44957,7 +45431,8 @@
     "claim_value": "child of Achilles",
     "source_id": "homer-iliad",
     "passage_ref": "22.260-22.288",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Achilles",
@@ -46349,7 +46824,8 @@
     "claim_value": "killed by Clitonymus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.13.8-3.14.2",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Patroclus",
@@ -46517,7 +46993,8 @@
     "claim_value": "killed by Sarpedon",
     "source_id": "homer-iliad",
     "passage_ref": "23.797-23.835",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Patroclus",
@@ -47853,7 +48330,8 @@
     "claim_value": "child of Theseus",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "7.425-7.468",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Aegeus",
@@ -47861,7 +48339,8 @@
     "claim_value": "child of Theseus",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "12.327-12.365",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Aegeus",
@@ -48085,7 +48564,8 @@
     "claim_value": "killed by Scylla",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "8.81-8.118",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Scylla",
@@ -49253,7 +49733,8 @@
     "claim_value": "child of Athena",
     "source_id": "homer-odyssey",
     "passage_ref": "2.267-2.308",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Telemachus",
@@ -49477,7 +49958,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "17.462-17.511",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Telemachus",
@@ -49485,7 +49967,8 @@
     "claim_value": "child of Odysseus",
     "source_id": "homer-odyssey",
     "passage_ref": "17.462-17.511",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Telemachus",
@@ -49565,7 +50048,8 @@
     "claim_value": "child of Zeus",
     "source_id": "homer-odyssey",
     "passage_ref": "21.96-21.142",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Telemachus",
@@ -49637,7 +50121,8 @@
     "claim_value": "child of Telemachus",
     "source_id": "homer-odyssey",
     "passage_ref": "23.39-23.84",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Telemachus",
@@ -50877,7 +51362,8 @@
     "claim_value": "child of Nestor (son of Priam)",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.3.27-E.3.33",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Priam",
@@ -50893,7 +51379,8 @@
     "claim_value": "child of Polites",
     "source_id": "homer-iliad",
     "passage_ref": "2.780-2.823",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Priam",
@@ -50901,7 +51388,8 @@
     "claim_value": "child of Hector",
     "source_id": "homer-iliad",
     "passage_ref": "2.780-2.823",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Priam",
@@ -50925,7 +51413,8 @@
     "claim_value": "child of Echemmon",
     "source_id": "homer-iliad",
     "passage_ref": "5.121-5.165",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Priam",
@@ -50933,7 +51422,8 @@
     "claim_value": "child of Chromius",
     "source_id": "homer-iliad",
     "passage_ref": "5.121-5.165",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Priam",
@@ -50941,7 +51431,8 @@
     "claim_value": "child of Paris",
     "source_id": "homer-iliad",
     "passage_ref": "6.503-7.16",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Priam",
@@ -50957,7 +51448,8 @@
     "claim_value": "child of Isus",
     "source_id": "homer-iliad",
     "passage_ref": "11.84-11.121",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Priam",
@@ -50965,7 +51457,8 @@
     "claim_value": "child of Antiphus",
     "source_id": "homer-iliad",
     "passage_ref": "11.84-11.121",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Priam",
@@ -50973,7 +51466,8 @@
     "claim_value": "child of Helenus",
     "source_id": "homer-iliad",
     "passage_ref": "12.80-12.107",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Priam",
@@ -50981,7 +51475,8 @@
     "claim_value": "child of Deiphobus",
     "source_id": "homer-iliad",
     "passage_ref": "12.80-12.107",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Priam",
@@ -50989,7 +51484,8 @@
     "claim_value": "child of Hector",
     "source_id": "homer-iliad",
     "passage_ref": "13.17-13.58",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Priam",
@@ -50997,7 +51493,8 @@
     "claim_value": "child of Hector",
     "source_id": "homer-iliad",
     "passage_ref": "13.788-13.832",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Priam",
@@ -51005,7 +51502,8 @@
     "claim_value": "child of Hector",
     "source_id": "homer-iliad",
     "passage_ref": "14.361-14.401",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Priam",
@@ -51013,7 +51511,8 @@
     "claim_value": "child of Hector",
     "source_id": "homer-iliad",
     "passage_ref": "15.205-15.245",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Priam",
@@ -51021,7 +51520,8 @@
     "claim_value": "child of Hector",
     "source_id": "homer-iliad",
     "passage_ref": "17.412-17.455",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Priam",
@@ -51029,7 +51529,8 @@
     "claim_value": "child of Hector",
     "source_id": "homer-iliad",
     "passage_ref": "17.491-17.539",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Priam",
@@ -51045,7 +51546,8 @@
     "claim_value": "child of Polydorus",
     "source_id": "homer-iliad",
     "passage_ref": "20.379-20.418",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Priam",
@@ -51053,7 +51555,8 @@
     "claim_value": "child of Lycaon",
     "source_id": "homer-iliad",
     "passage_ref": "21.97-21.135",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Priam",
@@ -51589,7 +52092,8 @@
     "claim_value": "child of Chryses",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.3.34-E.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Briseis",
@@ -51597,7 +52101,8 @@
     "claim_value": "daughter of Chryses the priest",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.3.34-E.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Briseis",
@@ -51669,7 +52174,8 @@
     "claim_value": "killed by Dolon",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.3.34-E.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Odysseus",
@@ -51677,7 +52183,8 @@
     "claim_value": "killed by Rhesus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.3.34-E.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Odysseus",
@@ -51773,7 +52280,8 @@
     "claim_value": "killed by Demoptolemus",
     "source_id": "homer-odyssey",
     "passage_ref": "22.265-22.309",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Odysseus",
@@ -52189,7 +52697,8 @@
     "claim_value": "child of Asteropaeus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.4.6-E.5.4",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Pelegon",
@@ -52301,7 +52810,8 @@
     "claim_value": "killed by Schedius",
     "source_id": "homer-iliad",
     "passage_ref": "15.514-15.558",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Hector",
@@ -52893,7 +53403,8 @@
     "claim_value": "married to Peleus",
     "source_id": "homer-iliad",
     "passage_ref": "17.412-17.455",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ajax",
@@ -52925,7 +53436,8 @@
     "claim_value": "killed by Laodamas",
     "source_id": "homer-iliad",
     "passage_ref": "15.514-15.558",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Ajax",
@@ -53037,7 +53549,8 @@
     "claim_value": "child of Glaucus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.5.14-E.5.21",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Antenor",
@@ -53045,7 +53558,8 @@
     "claim_value": "child of Archelochus",
     "source_id": "homer-iliad",
     "passage_ref": "2.780-2.823",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Antenor",
@@ -53061,7 +53575,8 @@
     "claim_value": "child of Laodocus",
     "source_id": "homer-iliad",
     "passage_ref": "4.85-4.126",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Antenor",
@@ -53101,7 +53616,8 @@
     "claim_value": "child of Archelochus",
     "source_id": "homer-iliad",
     "passage_ref": "12.80-12.107",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Antenor",
@@ -53725,7 +54241,8 @@
     "claim_value": "child of Antiphus",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.6.14",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Thessalus",
@@ -54349,7 +54866,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ploto",
@@ -54357,7 +54875,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eudora",
@@ -54365,7 +54884,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eudora",
@@ -54373,7 +54893,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eudora",
@@ -54381,7 +54902,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eudora",
@@ -54389,7 +54911,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Galene",
@@ -54397,7 +54920,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Galene",
@@ -54405,7 +54929,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Glauce (Nereid)",
@@ -54413,7 +54938,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Glauce (Nereid)",
@@ -54421,7 +54947,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Speo",
@@ -54429,7 +54956,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Speo",
@@ -54437,7 +54965,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Thoe",
@@ -54445,7 +54974,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Thoe",
@@ -54453,7 +54983,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Thoe",
@@ -54461,7 +54992,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Thoe",
@@ -54469,7 +55001,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Pasithea",
@@ -54477,7 +55010,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Pasithea",
@@ -54485,7 +55019,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Agaue",
@@ -54493,7 +55028,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Agaue",
@@ -54501,7 +55037,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Nisaea",
@@ -54509,7 +55046,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Nisaea",
@@ -54517,7 +55055,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Protomedea",
@@ -54525,7 +55064,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Protomedea",
@@ -54533,7 +55073,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Doris (Nereid)",
@@ -54541,7 +55082,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Doris (Nereid)",
@@ -54549,7 +55091,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Panopea",
@@ -54573,7 +55116,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Cymodoce",
@@ -54581,7 +55125,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Cymatolege",
@@ -54589,7 +55134,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Cymatolege",
@@ -54597,7 +55143,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Alimede",
@@ -54605,7 +55152,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Alimede",
@@ -54613,7 +55161,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Pontoporea",
@@ -54621,7 +55170,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Pontoporea",
@@ -54629,7 +55179,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Leagore",
@@ -54637,7 +55188,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Leagore",
@@ -54645,7 +55197,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Euagore",
@@ -54653,7 +55206,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Euagore",
@@ -54661,7 +55215,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Laomedea",
@@ -54669,7 +55224,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Laomedea",
@@ -54677,7 +55233,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Polynoe",
@@ -54701,7 +55258,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Euarne",
@@ -54709,7 +55267,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menippe",
@@ -54717,7 +55276,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Menippe",
@@ -54725,7 +55285,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Neso",
@@ -54733,7 +55294,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Neso",
@@ -54741,7 +55303,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eupompe",
@@ -54749,7 +55312,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eupompe",
@@ -54757,7 +55321,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Themisto (Nereid)",
@@ -54765,7 +55330,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Themisto (Nereid)",
@@ -54773,7 +55339,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Pronoe",
@@ -54797,7 +55364,8 @@
     "claim_value": "child of Nereus",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Nemertes",
@@ -54805,7 +55373,8 @@
     "claim_value": "child of Doris",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ocypetes",
@@ -54813,7 +55382,8 @@
     "claim_value": "child of Thaumas",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ocypetes",
@@ -54821,7 +55391,8 @@
     "claim_value": "child of Electra",
     "source_id": "hesiod-theogony",
     "passage_ref": "233-269",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Graiae",
@@ -54917,7 +55488,8 @@
     "claim_value": "killed by Iolaus",
     "source_id": "hesiod-theogony",
     "passage_ref": "306-345",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Hydra",
@@ -54965,7 +55537,8 @@
     "claim_value": "child of Ceto",
     "source_id": "hesiod-theogony",
     "passage_ref": "306-345",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ladon",
@@ -54973,7 +55546,8 @@
     "claim_value": "child of Phorcys",
     "source_id": "hesiod-theogony",
     "passage_ref": "306-345",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ladon",
@@ -54981,7 +55555,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "306-345",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ladon",
@@ -54989,7 +55564,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "306-345",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Tethys",
@@ -55029,7 +55605,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "306-345",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Alpheus",
@@ -55037,7 +55614,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "306-345",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Alpheus",
@@ -55285,7 +55863,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "306-345",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Simois",
@@ -55293,7 +55872,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "306-345",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Peneus",
@@ -55301,7 +55881,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "306-345",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Peneus",
@@ -55309,7 +55890,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "306-345",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Caicus",
@@ -55317,7 +55899,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "306-345",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Caicus",
@@ -55325,7 +55908,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "306-345",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Sangarius",
@@ -55485,7 +56069,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Urania (Oceanid)",
@@ -55493,7 +56078,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Hippo",
@@ -55517,7 +56103,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Rhodea",
@@ -55525,7 +56112,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Zeuxo",
@@ -55565,7 +56153,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Idyia",
@@ -55573,7 +56162,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Pasithoe",
@@ -55645,7 +56235,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Polydora (Oceanid)",
@@ -55653,7 +56244,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Cerceis",
@@ -55677,7 +56269,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Pluto (Oceanid)",
@@ -55685,7 +56278,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Perseis",
@@ -55693,7 +56287,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Perseis",
@@ -55701,7 +56296,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ianeira",
@@ -55709,7 +56305,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Ianeira",
@@ -55717,7 +56314,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Acaste",
@@ -55789,7 +56387,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Europa (Oceanid)",
@@ -55797,7 +56396,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Telesto",
@@ -55821,7 +56421,8 @@
     "claim_value": "child of Oceanus",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Chryseis",
@@ -55829,7 +56430,8 @@
     "claim_value": "child of Tethys",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Chryseis",
@@ -56125,7 +56727,8 @@
     "claim_value": "child of Eos",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "15.186-15.213",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eos",
@@ -56133,7 +56736,8 @@
     "claim_value": "child of Pallas",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "15.186-15.213",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eos",
@@ -56149,7 +56753,8 @@
     "claim_value": "daughter of Pallas",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "15.186-15.213",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Eos",
@@ -56261,7 +56866,8 @@
     "claim_value": "child of Styx",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Zelus",
@@ -56269,7 +56875,8 @@
     "claim_value": "child of Pallas",
     "source_id": "hesiod-theogony",
     "passage_ref": "346-403",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Nike",
@@ -56341,7 +56948,8 @@
     "claim_value": "child of Apollo",
     "source_id": "hesiod-homeric-hymns",
     "passage_ref": "3.30-3.82",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Leto",
@@ -56349,7 +56957,8 @@
     "claim_value": "child of Apollo",
     "source_id": "hesiod-homeric-hymns",
     "passage_ref": "3.83-3.132",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Leto",
@@ -56357,7 +56966,8 @@
     "claim_value": "child of Apollo",
     "source_id": "hesiod-homeric-hymns",
     "passage_ref": "4.260-4.303",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Leto",
@@ -56477,7 +57087,8 @@
     "claim_value": "married to Ares",
     "source_id": "hesiod-theogony",
     "passage_ref": "924-955",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Aphrodite",
@@ -58293,7 +58904,8 @@
     "claim_value": "child of Phereclus",
     "source_id": "homer-iliad",
     "passage_ref": "5.29-5.75",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Tecton",
@@ -58301,7 +58913,8 @@
     "claim_value": "child of Polyneus",
     "source_id": "homer-odyssey",
     "passage_ref": "8.83-8.120",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Hypsenor",
@@ -58661,7 +59274,8 @@
     "claim_value": "killed by Elatus",
     "source_id": "homer-odyssey",
     "passage_ref": "22.265-22.309",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Elatus",
@@ -58677,7 +59291,8 @@
     "claim_value": "Killed by the swineherd Eumaeus in the hall fight",
     "source_id": "homer-odyssey",
     "passage_ref": "22.265-22.309",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Melanthius",
@@ -59141,7 +59756,8 @@
     "claim_value": "killed by Peisander",
     "source_id": "homer-odyssey",
     "passage_ref": "22.265-22.309",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Peisander",
@@ -59165,7 +59781,8 @@
     "claim_value": "Killed by the herdsman of the cattle (Philoetius) in the hall fight",
     "source_id": "homer-odyssey",
     "passage_ref": "22.265-22.309",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Iphidamas",
@@ -59493,7 +60110,8 @@
     "claim_value": "child of Cteatus",
     "source_id": "homer-iliad",
     "passage_ref": "13.169-13.205",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Actor",
@@ -59501,7 +60119,8 @@
     "claim_value": "child of Echecles",
     "source_id": "homer-iliad",
     "passage_ref": "16.155-16.197",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Actor",
@@ -59509,7 +60128,8 @@
     "claim_value": "child of Erithus",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "5.74-5.106",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Hippodameia",
@@ -59973,7 +60593,8 @@
     "claim_value": "child of Tlepolemus",
     "source_id": "homer-iliad",
     "passage_ref": "16.394-16.438",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Damastor",
@@ -59981,7 +60602,8 @@
     "claim_value": "child of Agelaus",
     "source_id": "homer-odyssey",
     "passage_ref": "20.320-20.370",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Epeigeus",
@@ -60021,7 +60643,8 @@
     "claim_value": "child of Laogonus",
     "source_id": "homer-iliad",
     "passage_ref": "16.593-16.631",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Onetor",
@@ -60029,7 +60652,8 @@
     "claim_value": "child of Phrontis",
     "source_id": "homer-odyssey",
     "passage_ref": "3.276-3.312",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Echeclus",
@@ -61261,7 +61885,8 @@
     "claim_value": "child of Laodamas",
     "source_id": "homer-odyssey",
     "passage_ref": "7.152-7.180",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Alcinous",
@@ -61269,7 +61894,8 @@
     "claim_value": "child of Laodamas",
     "source_id": "homer-odyssey",
     "passage_ref": "8.121-8.164",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Alcinous",
@@ -61685,7 +62311,8 @@
     "claim_value": "Victim of a traitor-wife (Eriphyle)",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "8.281-8.328",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Amphiaraus",
@@ -61757,7 +62384,8 @@
     "claim_value": "child of Eurymachus",
     "source_id": "homer-odyssey",
     "passage_ref": "15.493-15.544",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Polybus",
@@ -61765,7 +62393,8 @@
     "claim_value": "child of Eurymachus",
     "source_id": "homer-odyssey",
     "passage_ref": "16.308-16.357",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Polybus",
@@ -61773,7 +62402,8 @@
     "claim_value": "child of Eurymachus",
     "source_id": "homer-odyssey",
     "passage_ref": "16.406-16.447",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Polybus",
@@ -61781,7 +62411,8 @@
     "claim_value": "child of Eurymachus",
     "source_id": "homer-odyssey",
     "passage_ref": "20.320-20.370",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "reversed_direction"
   },
   {
     "subject_name": "Polybus",
@@ -61965,7 +62596,8 @@
     "claim_value": "killed by Amphimedon",
     "source_id": "homer-odyssey",
     "passage_ref": "22.265-22.309",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Amphimedon",
@@ -62413,7 +63045,8 @@
     "claim_value": "child of Nileus",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "5.177-5.209",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Nileus",
@@ -62421,7 +63054,8 @@
     "claim_value": "child of Nile",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "5.177-5.209",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Nileus",
@@ -62429,7 +63063,8 @@
     "claim_value": "Falsely claimed to be begotten by the seven-fold Nile river, shield adorned with seven gold and silver streams",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "5.177-5.209",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Pierides",
@@ -66581,7 +67216,8 @@
     "claim_value": "turned into a bird after mourning the death of his wife Asterope",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "3.12.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Aesacus",
@@ -67733,7 +68369,8 @@
     "claim_value": "exchanged arms with Glaucus after recalling the friendship of their fathers",
     "source_id": "apollodorus-bibliotheca",
     "passage_ref": "E.3.34-E.4.5",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Diomedes",
@@ -67765,7 +68402,8 @@
     "claim_value": "Rebuked Ulysses by name for cowardly flight after abandoning Nestor",
     "source_id": "ovid-metamorphoses",
     "passage_ref": "13.43-13.81",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Diomedes",
@@ -70669,7 +71307,8 @@
     "claim_value": "went to Olympus to ask Zeus for the maidens' marriage to be accomplished",
     "source_id": "homer-odyssey",
     "passage_ref": "20.54-20.101",
-    "trust_tier": 2
+    "trust_tier": 2,
+    "rejection_reason": "unclassified_legacy"
   },
   {
     "subject_name": "Aphrodite",

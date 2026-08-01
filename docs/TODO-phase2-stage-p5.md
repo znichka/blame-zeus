@@ -556,10 +556,11 @@ for B9/B12, independently of the detector budget, which they do not spend.
 
 **Why the amendment is warranted here, on the corrected measurement.** The original argument — *all
 639 existing rejections sit at passages a batch has already opened, so the queue never works them
-off* — **is false and is not the reason.** Measured: **252 of the 268** passages holding those 639
-still carry tier-3 rows, so the queue reaches them on its own and F5's mechanism types the **390**
-rejections there for free; only **249 rows over 16 passages** are stranded today. Under the rule
-those 390 are textbook **class 3** — *the queue brings it back on its own*.
+off* — **is false and is not the reason.** After B13 typed 288 as `reversed_direction`, the 351
+`unclassified_legacy` rows sit at 88 passages: **72 of those passages still hold tier-3 rows**, so
+the queue reaches them on its own and F5's mechanism types the **106 rows there for free**; only
+**245 rows at 16 stranded passages** are not queue-reachable. Under the rule those 106 are textbook
+**class 3** — *the queue brings it back on its own*.
 
 The real asymmetry is prospective. A reading batch **finishes** the passages it opens: of the 23
 passages C1 has adjudicated, only **6** still hold a tier-3 row. So every rejection written from here
@@ -633,16 +634,21 @@ emit a finding.
       belongs to a different figure* (GAP-011 / namesake work), *rejection was namesake-scoped and
       the edge is correct*. They cannot be told apart before B10 types them, and that is the finding,
       not a limitation of the tool.
-- [ ] **B13** — **Mechanical backfill**, no corpus reads. A14's 42 and A15's 6 direction findings →
+- [x] **B13** — **Mechanical backfill**, no corpus reads. A14's 42 and A15's 6 direction findings →
       `reversed_direction`; any `<UNKNOWN>` / `<none>` / empty subject → `malformed_subject`
       (**0 such rows are at tier 2 today** — the 108 junk rows are still tier 3 and are Track C's, per
       that track's exit); everything else → `unclassified_legacy`.
       **Exit:** every tier-2 row carries a code, and the `unclassified_legacy` count is recorded as
-      F5's opening balance — **591 rows** at the time of writing (`639 − 48` mechanically typed).
-      **B13 records the queue-reachability split of those 591, not just the total** — over the full
-      639 it is 390 rows at 252 reopened passages against 249 at 16 stranded ones, and B13's 48 come
-      off one side or the other, so the split must be recomputed after typing rather than inherited.
-      The stranded count is the only number F5 has to spend reads on.
+      F5's opening balance.
+      **Actual counts (2026-08-01):** 639 tier-2 rows typed; `reversed_direction` = **288**
+      (A14/A15 detection applied to tier-2 rows — larger than the tier-3 findings because the
+      guard that skips tier-2 in A14/A15 is lifted here); `malformed_subject` = **0**;
+      `unclassified_legacy` = **351** (F5's opening balance, `639 − 288`).
+      **Queue-reachability split of the 351 unclassified_legacy rows:** 88 distinct passages;
+      72 passages queue returns (106 rows — typed for free when queue reopens them); **16 stranded
+      passages (245 rows) — F5 must spend reads on these.**
+      Implementation: `ingestion/extraction/rejection_backfill.py`; batch label
+      `p5-track-b13-backfill` in `promotion_log.json`.
 
 **Exit for B9–B13:** rejection is a typed, queryable verdict; a correction authored from an open
 segment reaches `V12_1__…`; A16 counts it; and `claim_edge_reconcile` runs in the batch loop.
@@ -696,10 +702,10 @@ C1's 100 passages are **~257k characters**; the full 1,059 are **~2.54M characte
       signal is live in `review_passage` (risk line + most-suspicious-first ordering, G6) and identity
       is no longer the largest rejection cause.
       **What batches 1–9 could not record, and batch 10 onward must:** every rejection they wrote is
-      untyped (`unclassified_legacy`) and every correction they read is lost — 639 rows over 268
-      passages. **F5 owns only the part the queue cannot reach** (249 rows at 16 passages); the other
-      390, at the 252 passages that still hold tier-3 rows, are typed for free when the queue reopens
-      them. **Batches 1–9 have adjudicated 23 of C1's 100 passages, leaving 77.**
+      untyped (`unclassified_legacy`) — 351 of the 639 tier-2 rows after B13 typed 288 as
+      `reversed_direction`. **F5 owns only the part the queue cannot reach** (245 rows at 16 stranded
+      passages); the other 106, at the 72 passages that still hold tier-3 rows, are typed for free
+      when the queue reopens them. **Batches 1–9 have adjudicated 23 of C1's 100 passages, leaving 77.**
       **What changed under
       C1 while it was paused, and what a batch-10 reviewer must know** (it was written for batch 4,
       and every word of it still binds — the pool has not been regenerated since)**:** the candidate pool was
@@ -961,15 +967,12 @@ removing the placeholder shifts the ranked list.
       passage_ref)`. `review_passage` surfaces any legacy rejection for a passage it opens, so a row
       whose passage is re-opened for *any* reason is typed for free and the register shrinks without a
       dedicated read — which is why the count is read, not the passage list.
-      **Opening balance: 591 rows over at most 268 passages** (B13's exit). The queue-reachability
-      split is measured over the full 639 — **390 rows at 252 passages the queue reopens, 249 at the
-      16 it does not** — so B13's 48 mechanical typings come off one side or the other and B13 records
-      the post-typing split rather than inheriting this one. **The 390 are ordinary class-3 work and
-      need no reads of their own. The register's real cost is the ≤249 rows at the 16 passages the
-      queue never returns to**, less whatever C0's 62-passage pass absorbs; after C0, 206 of the 268
-      passages remain in the register at all. Read
-      the second number, not the first: the opening balance overstates the work by an order of
-      magnitude and was, in the first draft of this item, the whole justification for it.
+      **Opening balance (B13 actual, 2026-08-01): 351 rows over 88 passages.** The queue-reachability
+      split is measured over the 351 `unclassified_legacy` rows only — **106 rows at 72 passages the
+      queue reopens, 245 rows at the 16 passages it does not.** The 106 are ordinary class-3 work and
+      need no reads of their own. **The register's real cost is the 245 rows at the 16 stranded
+      passages.** Read the second number, not the first: the opening balance overstates the work and
+      was, in the first draft of this item, the whole justification for it.
       **Exit:** the register is empty, **or** every remaining entry carries a stated reason why
       re-reading its passage is not worth its rows — the same "rows at stake" discipline E6 requires
       of `docs/DATA-GAPS.md`. The stage does not close on an untyped rejection with no recorded
