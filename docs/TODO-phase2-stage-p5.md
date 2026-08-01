@@ -683,17 +683,27 @@ Sprint sizes below are row counts, which understate the work: the read cost is t
 C1's 100 passages are **~257k characters**; the full 1,059 are **~2.54M characters ≈ 424k words**
 (median segment 2,504 chars). Budget by characters, not by checkbox.
 
-- [ ] **C0** — **The 101-row correction pass** `[DEVIATED - see DEVIATIONS.md #DEV-150]`. Runs
-      immediately after B13, before C1 batch 10. **Table: `variant_claims`. Expected rows: ≤101**,
-      less whatever the seedgen 4-tuple dedup collapses — named up front per the seeding rule, and
-      closed on an A16 move like any seeding batch.
-      Re-open the **62 passages** behind the 101 rejections whose correction is immediately seedable
-      (both names already in `entities`) and author those corrections. This is the highest
-      row-per-read ratio anywhere in the stage — **101 rows from 62 segment reads**, against C1's
-      2,229 adjudications from 100 reads, most of which are not promotions — and it is available only
-      because B11 exists; before it, those 62 reads produced nothing.
-      The remaining 182 corrections of the 283 are blocked on a missing entity and are **Track D's**,
+- [ ] **C0** — **The correction pass** `[DEVIATED - see DEVIATIONS.md #DEV-150]`. Runs
+      immediately after B13, before C1 batch 10. **Table: `variant_claims`. Expected rows: ≤273**
+      (before 4-tuple dedup; actual will be lower) — named up front per the seeding rule, and closed
+      on an A16 move like any seeding batch.
+      **Corrected 2026-08-01 before the batch starts** — original "101 rows / 62 passages" is stale:
+      P6 added entities that promoted all absent inversions to seedable (Track D entities landed), so
+      the live figures are **273 rows across 60 passages**. Construction: `python -m
+      extraction.rejection_audit` → `absent_seedable_today`; a divergence from 273 means the pool
+      changed and that script is authoritative. The "182 blocked on a missing entity" and "0 wait on
+      Track D" lines below replace the original 101/182 split.
+      Re-open the **60 passages** behind the 273 rejections and author those corrections. Split:
+      **18 passages already opened by C1** (220 rows — re-open for corrections; these were not
+      authorable before B11 existed) and **42 new passages** (53 rows). Work the 18 re-opens first:
+      highest row-per-read ratio, led by `hesiod-theogony 233-269` (63 rows), `apollodorus-bibliotheca
+      1.2.1-1.2.7` (30 rows), `hesiod-theogony 346-403` (30 rows). Construction: see the analysis in
+      the 2026-08-01 conversation just before this batch started.
+      This is the highest correction-per-read ratio anywhere in the stage and is available only
+      because B11 exists; before it, those reads produced nothing authorable.
+      The remaining 0 corrections of the 273 are blocked on a missing entity and are **Track D's**,
       not this item's; they re-queue here once the `Z_HOLD` entities land.
+      **A16 baseline before this batch:** row 1334/5877 = 22.7%, group 335/709 = 47.2%.
 - [ ] **C1** — Passages 1–100 → 2,229 tier-3 rows (33% of the pool), ~257k chars.
       **Batches 1–9 done** (batches 1–3 = 7 passages pre-P6; batches 4-re-review through 9 landed
       2026-08-01 after the P6 gate lifted — DEV-148). Construction: the `p5-track-c1-*` entries in
