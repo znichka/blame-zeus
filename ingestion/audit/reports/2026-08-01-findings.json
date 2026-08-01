@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-01T11:22:32.529004+00:00",
+  "generatedAt": "2026-08-01T14:22:32.104558+00:00",
   "checks": [
     {
       "name": "A1",
@@ -955,7 +955,7 @@
     },
     {
       "name": "A10",
-      "summary": "1412 group(s), 576 with a promoted row, zero_promoted 836 (-167 since last run, --41 since the 795-group starting baseline)",
+      "summary": "1412 group(s), 576 with a promoted row, zero_promoted 836 (-0 since last run, --41 since the 795-group starting baseline)",
       "findings": [
         {
           "check": "A10",

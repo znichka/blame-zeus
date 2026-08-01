@@ -579,7 +579,7 @@ package, so `discover_checks()` (`audit/__main__.py`) never sees them — the lo
 P6 used for its G-track tooling. B11 edits A16, which the budget exempts as an instrument that cannot
 emit a finding.
 
-- [ ] **B9** — `ingestion/extraction/rejection_audit.py`. Commit the measurement, so every figure in
+- [x] **B9** — `ingestion/extraction/rejection_audit.py`. Commit the measurement, so every figure in
       ADR-023, GAP-012 and DEV-150 is re-derivable rather than quoted ("a recorded figure names its
       construction"). Joins `variant_claims_candidates.json` to
       `relationships_candidates_cleaned.json`, `entities_candidates_confirmed_v1.json` and
@@ -595,7 +595,7 @@ emit a finding.
       number, and the document is wrong, not the script. **The 34 / 243 / 283 split is against the
       560 rows with a derivable inverse key, not the 581** — the first draft of ADR-023 quoted 49%
       against 581 while partitioning 560, which is what the `+21` term exists to close.
-- [ ] **B10** — **Rejection typing.** Add `rejection_reason` to the reject path in
+- [x] **B10** — **Rejection typing.** Add `rejection_reason` to the reject path in
       `extraction/claim_evidence.py` and the notebook write cell, drawn from ADR-023's closed
       eight-value vocabulary. A rejection without a code **raises** — the same posture as the existing
       approved∩rejected contradiction guard, and for the same reason: a missing code is an omission,

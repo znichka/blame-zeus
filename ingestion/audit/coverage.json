@@ -35,6 +35,7 @@
     },
     "ceilingDerivation": {
       "candidates": 9096,
+      "overlayCount": 0,
       "droppedSubjectAbsent": 824,
       "droppedDedupCollapse": 2395,
       "reachableRows": 5877
