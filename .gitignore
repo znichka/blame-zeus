@@ -20,9 +20,3 @@ out/
 
 ### Logs ###
 *.log
-
-### Left on disk from the first version (branch v1) ###
-/ingestion/
-.venv/
-__pycache__/
-.pytest_cache/
