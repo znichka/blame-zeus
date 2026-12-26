@@ -54,6 +54,8 @@ The answer score of 23 out of 25 is not reliable either, because test questions 
 - **"Correct" is judged against the English translations.** (session-settled: user-approved — chosen over checking the Greek: the project works with an English corpus) Governs R29.
 - **No login.** (session-settled: user-approved — chosen over accounts: they would only be needed for stored chats, which are undecided)
 - **Old approvals are not imported.** (session-settled: user-approved — chosen over importing 1,395 approved claims: they have no quotes) Governs R49.
+- **Every work has a source type.** (session-settled: user-directed — chosen over dropping this idea from the first concept: it shows what kind of text tells each version) Governs R54.
+- **Translators' footnotes become a source of their own, later.** (session-settled: user-directed — chosen over leaving them out, as the first concept did: they name more ancient authors and versions) Governs R55.
 
 ### Actors
 
@@ -113,6 +115,8 @@ The database, lookups, trees and counts are all derived from the files and the t
 - R17. An event has a name and one account per work, and each account lists its passages, participants, place and what happened.
 - R18. The owner decides which accounts describe the same event and which marks refer to the same figure. Before a mark is changed, or figures are merged or split, the owner sees every approved fact this affects and can approve those facts again in the same confirmation, after the checks in R52.
 - R19. Each fact records the work it was read in and any older author that work cites for it.
+- R54. Each work has a source type: narrative poetry (*Iliad*, *Odyssey*, *Metamorphoses*), handbook (*Bibliotheca*), cosmology (*Theogony*) or hymn (*Homeric Hymns*). References and comparisons show the type, and an answer can use it to describe a disagreement, such as "the handbook says X, the poets say Y". The type never decides which version is right, and it describes the work that was read, not an older author that work cites.
+- R55. A source that comments on another work can be added later without changing existing texts, marks or approvals. A fact read in a translator's footnote is credited to that translator and to any ancient author the note cites, never to the work the note is about.
 - R20. Each fact is stored once, and trees, counts and conflicts are computed from the facts.
 - R21. A conflict is two different answers to the same question; naming different parents in different roles, or saying less than another source, is not a conflict.
 
@@ -306,6 +310,11 @@ Each example assumes the paragraphs it names have been reviewed.
   - **Then** before anything changes, the app lists the three facts from 306, runs the code checks and the checking model on them with the new figure, and shows every disagreement.
   - **When** the owner confirms the change without approving those facts again,
   - **Then** they return to proposed, and paragraph 306 is no longer finished.
+- AE19. **Covers R10, R19, R54.** Source types in a comparison
+  - **When** an answer compares the versions of Aphrodite's origin,
+  - **Then** *Theogony* is labelled cosmology, Apollodorus handbook, and the *Iliad* and Ovid narrative poetry, and no version is called more reliable because of its type.
+  - **When** an answer gives Hesiod's number of Niobe's children from Apollodorus 3.5.6,
+  - **Then** it is labelled as a handbook citing Hesiod, not as cosmology.
 
 ### Success Criteria
 
@@ -320,6 +329,7 @@ Each example assumes the paragraphs it names have been reviewed.
 
 - Maps. Places are recorded from the start so this stays possible.
 - More works, such as Hyginus, only after the original six are fully annotated.
+- Translators' footnotes, such as Frazer's notes on Apollodorus, as a source of their own with the type "translator's commentary". The text of the notes is not in `texts/` yet.
 - Running online. Visitors would only read and ask, flagging and review would stay on the owner's Mac, and a monthly limit on the API key would cap the cost.
 
 **Not planned**
@@ -349,8 +359,8 @@ Each example assumes the paragraphs it names have been reviewed.
 **Deferred to Planning: technical design, to be settled with the owner one topic at a time**
 
 1. Platform: Java, Spring Boot and Spring AI versions, and whether Spring AI is needed at all.
-2. How positions in a frozen text are addressed, and what happens if a text ever needs a correction.
-3. The fact model: roles for each of the ten kinds, events, older authors, and how a conflict is computed. Two test cases for origins: Aphrodite's foam and her parents are two versions, while Athena leaping from Zeus's head and being his daughter are one story (Apollodorus 1.3.6).
+2. How positions in a frozen text are addressed, and what happens if a text ever needs a correction. This includes how footnotes will attach to a passage later: *Theogony* and the *Homeric Hymns* still contain the note numbers, while the Apollodorus text has none, so Frazer's notes would need the passage number.
+3. The fact model: roles for each of the ten kinds, events, older authors, source types, sources that comment on another work, and how a conflict is computed. Two test cases for origins: Aphrodite's foam and her parents are two versions, while Athena leaping from Zeus's head and being his daughter are one story (Apollodorus 1.3.6).
 4. The format of the review files, permanent IDs, and how a decision reaches both file and database.
 5. The MCP tools, and how the owner's confirmation is enforced: no agent or hook can answer it, and R51 holds for files and database. A plain checksum is not enough, because an agent could recompute it.
 6. The extraction steps in Claude Code, and whether the checking model judges a proposed fact or extracts again from scratch.
