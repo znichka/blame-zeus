@@ -40706,7 +40706,7 @@
     "claim_value": "married to Helen",
     "source_id": "homer-odyssey",
     "passage_ref": "4.265-4.314",
-    "trust_tier": 3
+    "trust_tier": 1
   },
   {
     "subject_name": "Menelaus",
@@ -73405,5 +73405,53 @@
     "source_id": "ovid-metamorphoses",
     "passage_ref": "15.307-15.355",
     "trust_tier": 3
+  },
+  {
+    "subject_name": "Io",
+    "claim_type": "parentage",
+    "claim_value": "daughter of Inachus",
+    "source_id": "apollodorus-bibliotheca",
+    "passage_ref": "2.1.3",
+    "trust_tier": 1
+  },
+  {
+    "subject_name": "Io",
+    "claim_type": "parentage",
+    "claim_value": "daughter of Piren",
+    "source_id": "apollodorus-bibliotheca",
+    "passage_ref": "2.1.3",
+    "trust_tier": 1
+  },
+  {
+    "subject_name": "Io",
+    "claim_type": "parentage",
+    "claim_value": "daughter of Inachus",
+    "source_id": "apollodorus-bibliotheca",
+    "passage_ref": "2.1.3",
+    "trust_tier": 1
+  },
+  {
+    "subject_name": "Io",
+    "claim_type": "parentage",
+    "claim_value": "daughter of Piren",
+    "source_id": "apollodorus-bibliotheca",
+    "passage_ref": "2.1.3",
+    "trust_tier": 1
+  },
+  {
+    "subject_name": "Io",
+    "claim_type": "parentage",
+    "claim_value": "daughter of Inachus",
+    "source_id": "apollodorus-bibliotheca",
+    "passage_ref": "2.1.3",
+    "trust_tier": 1
+  },
+  {
+    "subject_name": "Io",
+    "claim_type": "parentage",
+    "claim_value": "daughter of Piren",
+    "source_id": "apollodorus-bibliotheca",
+    "passage_ref": "2.1.3",
+    "trust_tier": 1
   }
 ]

@@ -684,25 +684,23 @@ C1's 100 passages are **~257k characters**; the full 1,059 are **~2.54M characte
 (median segment 2,504 chars). Budget by characters, not by checkbox.
 
 - [ ] **C0** — **The correction pass** `[DEVIATED - see DEVIATIONS.md #DEV-150]`. Runs
-      immediately after B13, before C1 batch 10. **Table: `variant_claims`. Expected rows: ≤273**
+      immediately after B13, before C1 batch 10. **Table: `variant_claims`. Expected rows: ≤33**
       (before 4-tuple dedup; actual will be lower) — named up front per the seeding rule, and closed
       on an A16 move like any seeding batch.
-      **Corrected 2026-08-01 before the batch starts** — original "101 rows / 62 passages" is stale:
-      P6 added entities that promoted all absent inversions to seedable (Track D entities landed), so
-      the live figures are **273 rows across 60 passages**. Construction: `python -m
-      extraction.rejection_audit` → `absent_seedable_today`; a divergence from 273 means the pool
-      changed and that script is authoritative. The "182 blocked on a missing entity" and "0 wait on
-      Track D" lines below replace the original 101/182 split.
-      Re-open the **60 passages** behind the 273 rejections and author those corrections. Split:
-      **18 passages already opened by C1** (220 rows — re-open for corrections; these were not
-      authorable before B11 existed) and **42 new passages** (53 rows). Work the 18 re-opens first:
-      highest row-per-read ratio, led by `hesiod-theogony 233-269` (63 rows), `apollodorus-bibliotheca
-      1.2.1-1.2.7` (30 rows), `hesiod-theogony 346-403` (30 rows). Construction: see the analysis in
-      the 2026-08-01 conversation just before this batch started.
-      This is the highest correction-per-read ratio anywhere in the stage and is available only
-      because B11 exists; before it, those reads produced nothing authorable.
-      The remaining 0 corrections of the 273 are blocked on a missing entity and are **Track D's**,
-      not this item's; they re-queue here once the `Z_HOLD` entities land.
+      **Corrected twice 2026-08-01 before the batch starts.** First correction set "273 / 60
+      passages"; that figure was wrong because it counted ALL tier-2 parentage rows with an absent
+      inverse, not just `reversed_direction` ones. `review_passage` proposes corrections only for
+      `rejection_reason == "reversed_direction"` rows; `unclassified_legacy` rows that happen to have
+      an absent inverse get no auto-proposal and are not C0's scope. Second (final) correction:
+      **33 absent+seedable reversed_direction rows across 28 passages**. Construction: filter
+      `variant_claims_candidates.json` to `trust_tier=2 AND rejection_reason="reversed_direction"`,
+      run `rejection_audit`'s `_find_inverse` logic on each, keep `bucket=="absent" AND parent in
+      known_names`. The original 101/62 figures pre-date B13 (all rows were `unclassified_legacy`
+      before B13 typed them) and are superseded by this count.
+      Open the **28 passages** and author corrections for those 33 rows — `review_passage` shows
+      proposed corrections at the bottom of each passage for every `reversed_direction` rejection.
+      The remaining 240 absent-inverse `unclassified_legacy` rows are not auto-proposable; they are
+      ordinary C-track work when the queue reaches their passages.
       **A16 baseline before this batch:** row 1334/5877 = 22.7%, group 335/709 = 47.2%.
 - [ ] **C1** — Passages 1–100 → 2,229 tier-3 rows (33% of the pool), ~257k chars.
       **Batches 1–9 done** (batches 1–3 = 7 passages pre-P6; batches 4-re-review through 9 landed
