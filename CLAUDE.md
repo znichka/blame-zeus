@@ -8,7 +8,6 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 This is the second version, written from scratch in Java. The first version is on the branch `v1`.
 
 - `docs/plans/2026-12-26-1546-feat-sourced-myth-chat-plan.md`: requirements, pitfalls of the first version, and the technical design topics
-- `docs/CONCEPT.md`: the original idea; where it differs from the requirements, the requirements win
 
 ## Git Workflow
 

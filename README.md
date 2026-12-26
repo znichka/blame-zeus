@@ -9,8 +9,7 @@ Second version, written from scratch in Java.
 The requirements are done, the technical design is in progress, and there is no code yet.
 
 - Requirements: [docs/plans/2026-12-26-1546-feat-sourced-myth-chat-plan.md](docs/plans/2026-12-26-1546-feat-sourced-myth-chat-plan.md)
-- Original idea: [docs/CONCEPT.md](docs/CONCEPT.md)
-- First version: branch `v1`
+- First version, including the original concept: branch `v1`
 
 ## Texts
 

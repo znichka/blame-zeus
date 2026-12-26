@@ -29,7 +29,7 @@ Behind it is a frozen, gradually annotated text with a catalogue of facts the ow
 
 ### Problem Frame
 
-The first version (`docs/CONCEPT.md`) set out to show where ancient sources disagree and to attribute each version to its text.
+The first version (`docs/CONCEPT.md` on the branch `v1`) set out to show where ancient sources disagree and to attribute each version to its text.
 Its data could not be trusted.
 Extraction never asked for a quote, merged people whose names look alike, and stored the same fact in two tables of which only one was reviewed.
 In the reviewed part of the claims, 639 were rejected, and 581 of those were about who is whose child.
@@ -415,7 +415,7 @@ Each example assumes the paragraphs it names have been reviewed.
 
 ### Sources and Research
 
-- Product idea: `docs/CONCEPT.md`.
+- Original product idea: `docs/CONCEPT.md` on the branch `v1`.
 - Text size: 3,326 passages in six works. The first group is 386 in Apollodorus, 85 in *Theogony* and 30 in the Greek part of the Catalogue of Ships (*Iliad* 2.484–2.759).
 - Why review goes by paragraph and not by figure: the 20 most mentioned figures appear in 2,367 of the 3,326 passages, so going figure by figure would reopen the same passages repeatedly.
 - Claude prices: [pricing page](https://platform.claude.com/docs/en/about-claude/pricing). Haiku 5.5 costs $0.10 per million input tokens and $0.50 per million output tokens for prompts up to 100,000 tokens.
