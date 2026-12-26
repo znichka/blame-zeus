@@ -1,46 +1,28 @@
 ### macOS ###
 .DS_Store
-.DS_Store?
 ._*
-.Spotlight-V100
-.Trashes
-.AppleDouble
-.LSOverride
 
-### Gradle ###
+### Gradle, Java ###
 .gradle/
 build/
 !gradle/wrapper/gradle-wrapper.jar
+*.class
 
-### IntelliJ IDEA ###
+### IDE ###
 .idea/
 *.iml
-*.ipr
-*.iws
+.vscode/
 out/
 
-### VS Code ###
-.vscode/
-
-### Environment ###
+### Secrets ###
 .env
 !.env.example
 
-### Python (ingestion) ###
-ingestion/.venv/
-__pycache__/
-*.pyc
-*.pyo
-
-### Corpus (public-domain plaintext; too large for git) ###
-ingestion/corpus/
-
-### Extraction candidates (ingestion/extraction/output/) ###
-# JSON candidate/review files are tracked (DEV-044) so B3-B6 review edits have git
-# history; the checkpoint cache and OS metadata stay ignored.
-ingestion/extraction/output/.checkpoint.jsonl
-ingestion/extraction/output/.DS_Store
-
 ### Logs ###
 *.log
-spring.log
+
+### Left on disk from the first version (branch v1) ###
+/ingestion/
+.venv/
+__pycache__/
+.pytest_cache/
