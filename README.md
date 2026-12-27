@@ -6,9 +6,9 @@ When the sources disagree, it shows each version and who tells it, without picki
 ## Status
 
 Second version, written from scratch in Java.
-The requirements are done, the technical design is in progress, and there is no code yet.
+The work is divided into seven areas, the technical design is in progress, and there is no code yet.
 
-- Requirements: [docs/plans/2026-12-26-1546-feat-sourced-myth-chat-plan.md](docs/plans/2026-12-26-1546-feat-sourced-myth-chat-plan.md)
+- Overview and list of areas: [docs/plans/2026-12-26-1546-feat-sourced-myth-chat-plan.md](docs/plans/2026-12-26-1546-feat-sourced-myth-chat-plan.md)
 - First version, including the original concept: branch `v1`
 
 ## Texts
