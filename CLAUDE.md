@@ -28,7 +28,7 @@ Do not choose libraries, create modules or write code for a topic before it is s
 
 ## Settled Rules
 
-- The files in `texts/` are frozen. Never edit them.
+- The files in `texts/` are frozen. Never edit them. The only exception: before anything is annotated, the owner corrects errors once that are only in our files and not in their source (area 1, "Positions in the Texts").
 - Public-domain translations only. No HTML scraping.
 - Only the owner approves facts. No agent, script or hook may approve one.
 - Code, documents and tests from `v1` are reference only. Do not copy its data in as approved.

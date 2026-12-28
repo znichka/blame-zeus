@@ -37,7 +37,7 @@ The session for this area can extend the list.
 
 **Review**
 
-- R31. Importance decides which paragraph comes next, and each opened paragraph is finished completely, starting with Apollodorus, *Theogony* and the Catalogue of Ships. A paragraph is finished when the owner has approved, rejected or deliberately left open every fact in it, and it stops being finished when one of its facts returns to proposed or is flagged.
+- R31. Importance decides which passage comes next, and each opened passage is finished completely, starting with Apollodorus, *Theogony* and the Catalogue of Ships. A passage is finished when the owner has approved, rejected or deliberately left open every fact in it, and it stops being finished when one of its facts returns to proposed or is flagged.
 - R32. The owner can flag a fact from its reference with a note, which hides it from answers, trees and counts until it is fixed, rejected or restored.
 - R33. The owner says whether a flag is about the fact or about the wording. A wording flag is kept as a test case for answers and leaves the fact approved and visible. When the owner is unsure, the flag counts as being about the fact.
 
@@ -46,7 +46,7 @@ The session for this area can extend the list.
 - F4. Report a mistake
   - **Trigger:** The owner sees something wrong in an answer, flags its reference, and says whether the fact or the wording is wrong.
   - **Actors:** A1, A2, A5
-  - **Steps, fact is wrong or the owner is unsure:** The fact disappears from results. In Claude Code the owner opens the flagged list, reads the paragraph and the note, and fixes, rejects or restores the fact. A fix is checked and confirmed as in F2. A restored fact returns to results only if the code checks pass; otherwise it stays hidden, and the owner can correct it, reject it, or fix the fact it clashes with and restore it again.
+  - **Steps, fact is wrong or the owner is unsure:** The fact disappears from results. In Claude Code the owner opens the flagged list, reads the passage and the note, and fixes, rejects or restores the fact. A fix is checked and confirmed as in F2. A restored fact returns to results only if the code checks pass; otherwise it stays hidden, and the owner can correct it, reject it, or fix the fact it clashes with and restore it again.
   - **Steps, wording is wrong:** The fact stays approved and visible. The question, the answer and the note are kept as a test case for answers.
   - **Outcome:** One correction changes every answer, tree and count that used the fact, and a wording mistake never hides a correct fact.
   - **Covered by:** R20, R32, R33, R52
@@ -68,7 +68,7 @@ Examples in other files that also cover this area: AE18 in [area 3](2026-12-26-1
 
 **Resolve Before Planning**
 
-- What a finding is, which kinds there are, and which states it goes through.
+- What a finding is, which types there are, and which states it goes through.
 - What progress means and what it shows. R30 only says that the owner can see it in Claude Code.
 - What decides importance after the first group named in R31.
 - Where the backlog is kept. The texts are frozen, and documents must not hold live counts.
@@ -84,4 +84,4 @@ Examples in other files that also cover this area: AE18 in [area 3](2026-12-26-1
 ### Sources and Research
 
 - Text size: 3,326 passages in six works. The first group is 386 in Apollodorus, 85 in *Theogony* and 30 in the Greek part of the Catalogue of Ships (*Iliad* 2.484–2.759).
-- Why review goes by paragraph and not by figure: the 20 most mentioned figures appear in 2,367 of the 3,326 passages, so going figure by figure would reopen the same passages repeatedly.
+- Why review goes by passage and not by figure: the 20 most mentioned figures appear in 2,367 of the 3,326 passages, so going figure by figure would reopen the same passages repeatedly.

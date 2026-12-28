@@ -12,7 +12,7 @@ execution: code
 
 ## Goal Capsule
 
-- **Objective:** The owner can read a paragraph with its marks and facts on a page and decide on them there.
+- **Objective:** The owner can read a passage with its marks and facts on a page and decide on them there.
 - **Product authority:** The owner. This file covers area 4 only; the other areas are not active scope.
 - **Open blockers:** No requirements yet; they are written in this area's first session. The tools from area 3 come first.
 
@@ -30,7 +30,7 @@ A review page on top of the tools from area 3, next to review in Claude Code.
 Read the [overview](2026-12-26-1546-feat-sourced-myth-chat-plan.md) and [area 1](2026-12-26-1943-feat-area-1-shared-base-plan.md) in full, and these requirements in other files.
 The session for this area can extend the list.
 
-- R31, R32, R33 in [area 2](2026-12-26-1943-feat-area-2-planning-and-monitoring-plan.md): the review order, finished paragraphs and flags.
+- R31, R32, R33 in [area 2](2026-12-26-1943-feat-area-2-planning-and-monitoring-plan.md): the review order, finished passages and flags.
 - R18, R27, R28, R29, R30, R51, R52 in [area 3](2026-12-26-1943-feat-area-3-claude-session-review-plan.md): the tools, checks and approval rules the page has to use, and what review in Claude Code already offers.
 
 ### Requirements

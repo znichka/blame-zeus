@@ -55,14 +55,14 @@ The session for this area can extend the list.
 - F3. Find and fill a gap
   - **Trigger:** The owner asks a question in working mode and sees unapproved facts or passages without facts.
   - **Actors:** A1, A2, A5
-  - **Steps:** The owner sends the paragraph to the front of the queue, or continues in Claude Code. F2 runs for that paragraph. The owner asks again.
+  - **Steps:** The owner sends the passage to the front of the queue, or continues in Claude Code. F2 runs for that passage. The owner asks again.
   - **Outcome:** The answer now includes the approved facts.
   - **Covered by:** R36, R37, R38, R39
 
 ### Acceptance Examples
 
 - AE8. **Covers R7, R37, R38.** Nothing approved yet
-  - **Given** a question whose paragraphs are not reviewed,
+  - **Given** a question whose passages are not reviewed,
   - **When** it is asked in the normal mode, **then** only quoted passages appear.
   - **When** it is asked in working mode, **then** unapproved facts appear as "not reviewed", and passages without facts are listed.
 

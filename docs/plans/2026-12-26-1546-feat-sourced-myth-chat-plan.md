@@ -39,7 +39,7 @@ The work is divided into seven areas, each settled in its own sessions.
 
 - [Area 2. Planning and monitoring](2026-12-26-1943-feat-area-2-planning-and-monitoring-plan.md): what is reviewed first, progress, a backlog for findings, found errors and flags.
 - [Area 3. Review from a Claude session](2026-12-26-1943-feat-area-3-claude-session-review-plan.md): extraction, checks, approval, and the MCP and command-line tools that areas 4 and 5 reuse.
-- [Area 4. Review UI](2026-12-26-1943-feat-area-4-review-ui-plan.md): a page for reading a paragraph with its marks and facts and deciding on them.
+- [Area 4. Review UI](2026-12-26-1943-feat-area-4-review-ui-plan.md): a page for reading a passage with its marks and facts and deciding on them.
 - [Area 5. Review mode in the chat UI](2026-12-26-1943-feat-area-5-review-mode-in-chat-plan.md): a hidden or temporary debug mode in which annotations can be fixed.
 
 **Building the solution**
@@ -136,7 +136,7 @@ Only requirements that cover several areas, and two that are done (R47, R48). Al
 
 **Pilot and tests**
 
-- R45. A pilot of about 40 paragraphs compares models for extraction, checking and chat before other parts are built on them, and measures how much of the subscription limit a paragraph uses.
+- R45. A pilot of about 40 passages compares models for extraction, checking and chat before other parts are built on them, and measures how much of the subscription limit a passage uses.
 
 **Starting over**
 
@@ -154,8 +154,8 @@ stateDiagram-v2
   HeldBack --> Rejected: owner rejects
   Proposed --> Approved: owner confirms
   Proposed --> Rejected: owner rejects
-  Proposed --> LeftOpen: owner leaves an unclear reference open
-  LeftOpen --> Proposed: reference resolved
+  Proposed --> LeftOpen: owner leaves an unclear mark open
+  LeftOpen --> Proposed: mark resolved
   Approved --> Flagged: owner flags it
   Approved --> Proposed: content or figure changed without confirmation
   Flagged --> Proposed: corrected and checked again
@@ -172,13 +172,13 @@ Proposed facts appear in working mode, labelled as R37 describes.
 
 The examples are in the area files.
 Quotes and passage numbers in them were checked in the six source files.
-Each example assumes the paragraphs it names have been reviewed.
+Each example assumes the passages it names have been reviewed.
 
 ### Success Criteria
 
 - Every reference shown in the normal mode opens at words identical to its quote.
 - When a fact turns out to be wrong, one correction fixes every answer, tree and count, with no second place to edit.
-- The chat is useful before all six works are finished, because unreviewed paragraphs are still found as quotes.
+- The chat is useful before all six works are finished, because unreviewed passages are still found as quotes.
 - The number of approved facts grows with every review session.
 
 ### Scope Boundaries
@@ -227,10 +227,10 @@ Pitfalls that concern one area are in its file.
 | Formats and libraries were assumed instead of tried | Five of six texts did not match the planned patterns (DEV-029); the vector store library required its own table layout (DEV-025) | Try each library and format on real data before designing around it |
 | Beta and mismatched versions broke the build | DEV-004, DEV-008, DEV-009 | Use released versions that support each other |
 
-**Worth keeping:** the six cleaned texts with their passage numbers, the paragraph boundaries, the read-only database user, running each answer test three times, and the 2,034 reviewed claims as a test set. Some of those reviews were done by agents, so samples need checking first.
+**Worth keeping:** the six cleaned texts with their passage numbers and passage boundaries, the read-only database user, running each answer test three times, and the 2,034 reviewed claims as a test set. Some of those reviews were done by agents, so samples need checking first.
 
 ### Sources and Research
 
 - Original product idea: `docs/CONCEPT.md` on the branch `v1`.
 - Subscription rules: [Claude Code legal and compliance](https://code.claude.com/docs/en/legal-and-compliance).
-- Local model candidates for a Mac with 48 GB: [Qwen 3.6 27B](https://openclawdc.com/blog/best-local-llms-48gb-ram/) and [Gemma 4 26B](https://threatfrontier.com/articles/best-open-weight-ai-models-48gb-apple-silicon-mac-2026). No comparison for this kind of extraction was found, so the pilot has to provide one.
+- Local model candidates for a Mac with 48 GB: [Qwen 3.6 27B](https://openclawdc.com/blog/best-local-llms-48gb-ram/) and [Gemma 4 26B](https://threatfrontier.com/articles/best-open-weight-ai-models-48gb-apple-silicon-mac-2026). No comparison for such extraction was found, so the pilot has to provide one.
