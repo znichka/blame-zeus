@@ -42,7 +42,7 @@ The session for this area can extend the list.
 **Visuals**
 
 - R8. The type of result decides the visual: ancestry gives a tree, relations give a graph, ship lists give a table, and other results give none.
-- R9. A tree or graph draws every version at once, with one line style per source and a filter by source.
+- R9. A tree or graph draws every version at once, with one line style per source and a filter by source. A tree never draws a figure as its own ancestor. Claims that would close such a loop are drawn as separate branches.
 - R10. Differing events and numbers are compared side by side with their quotes.
 
 ### Acceptance Examples

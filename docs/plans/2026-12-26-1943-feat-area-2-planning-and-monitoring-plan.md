@@ -37,7 +37,7 @@ The session for this area can extend the list.
 
 **Review**
 
-- R31. Importance decides which passage comes next, and each opened passage is finished completely, starting with Apollodorus, *Theogony* and the Catalogue of Ships. A passage is finished when the owner has approved, rejected or deliberately left open every fact in it, and it stops being finished when one of its facts returns to proposed or is flagged.
+- R31. Importance decides which passage comes next, and each opened passage is finished completely, starting with Apollodorus, *Theogony* and the Catalogue of Ships. A passage is finished when the owner has confirmed it, every mark in it is confirmed, rejected or deliberately left open, and every fact is approved, rejected or deliberately left open. It stops being finished when one of its marks or facts returns to proposed, or a fact is flagged.
 - R32. The owner can flag a fact from its reference with a note, which hides it from answers, trees and counts until it is fixed, rejected or restored.
 - R33. The owner says whether a flag is about the fact or about the wording. A wording flag is kept as a test case for answers and leaves the fact approved and visible. When the owner is unsure, the flag counts as being about the fact.
 

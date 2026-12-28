@@ -44,20 +44,20 @@ The session for this area can extend the list.
 
 **Marks and facts**
 
-- R18. The owner decides which accounts describe the same event and which marks refer to the same figure. Before a mark is changed, or figures are merged or split, the owner sees every approved fact this affects and can approve those facts again in the same confirmation, after the checks in R52.
+- R18. The owner decides which accounts describe the same event and which marks refer to the same figure. Before a mark is changed or rejected, or figures are merged or split, the owner sees every approved fact this affects and can approve those facts again in the same confirmation, after the checks in R52.
 
 **Extraction**
 
 - R26. Figures in a passage are identified before its facts, from a list of known figures with "new" and "unsure" allowed, and never from similar spelling alone. A mark that could mean several figures is recorded as unclear with its candidates, and a fact that depends on an unsure or unclear figure cannot be approved.
 - R27. A different model checks every proposed fact without seeing the first model's reasoning, and disagreements are shown to the owner.
-- R28. Code refuses a fact whose quote is not in the passage or that fits no kind, and holds back facts that make a figure its own ancestor or say the opposite of each other, such as A being both parent and child of B.
+- R28. Code refuses a fact whose quote is not in the passage or that fits no kind. It holds back facts that make a figure its own ancestor or say the opposite of each other, such as A being both parent and child of B, if the same source says both (area 1, "Said by"). If different sources say them, the owner sees a warning and can approve both, and the app shows them as a conflict. If a figure becomes its own ancestor, the warning shows the quotes and asks first whether the names mean the same figures. Creon is a "son of Menoeceus" (Apollodorus 3.5.8), and another Menoeceus is a "son of Creon" (3.6.7).
 
 **Review**
 
 - R29. A fact becomes approved only when the owner answers a confirmation that lists exactly what will be approved.
 - R30. In Claude Code the owner can see a passage with its marks and facts, including who each marked pronoun or description means and where that figure is named, correct, add, reject and approve them, list flagged facts, and see progress.
 - R34. Running extraction again never changes a review decision.
-- R51. An approval is valid only for the exact content the owner confirmed and for the figure each role finally leads to, and the app verifies this on every load. When either changes without a new confirmation, the fact returns to proposed, however many marks or passages away the change was. An approval written directly into a review file or the database has no effect.
+- R51. An approval is valid only for the exact content the owner confirmed and for the figure each role finally leads to, and the app verifies this on every load. When either changes without a new confirmation, the fact returns to proposed, however many marks or passages away the change was. An approved fact rests only on confirmed marks: in its roles, its exceptions and "said by", directly or through other marks. If one of them is no longer confirmed, the fact returns to proposed. A mark that points to a rejected mark, directly or through other marks, returns to proposed too. An approval written directly into a review file or the database has no effect.
 - R52. A fact the owner corrects or adds goes through the code checks and the checking model again before the confirmation. A failed code check blocks it, while a disagreement from the checking model is shown and the owner decides. The same holds for every fact affected by a changed mark or by merged or split figures: approving many facts again in one confirmation skips no check, and all disagreements are shown first. A fact restored unchanged needs only the code checks: if they pass it is approved again, and if they fail it stays flagged and hidden and the owner sees which facts it clashes with.
 
 **Access and operation**
@@ -74,7 +74,7 @@ The session for this area can extend the list.
   - **Trigger:** The owner asks Claude Code for the next passage.
   - **Actors:** A1, A2, A3, A5
   - **Steps:** The agent marks the figures and proposes facts. Code and the checking model check them. The owner reads the passage with its marks, facts and disagreements, and says what to change. The agent applies the changes, and code and the checking model check every changed or added fact again. The app shows the final list with any remaining disagreements, and the owner confirms.
-  - **Outcome:** Every fact is approved, rejected or left open, so the passage is finished, and its decisions are saved in its file.
+  - **Outcome:** The owner has confirmed the passage, every mark is confirmed, rejected or left open, and every fact is approved, rejected or left open, so the passage is finished, and its decisions are saved in its file.
   - **Covered by:** R13, R26, R27, R28, R29, R30, R31, R35, R51, R52
 
 ### Acceptance Examples
@@ -93,7 +93,7 @@ The session for this area can extend the list.
   - **Then** the fact is not offered for confirmation.
   - **When** the checking model disagrees with a corrected fact that passes the code checks,
   - **Then** the owner sees the disagreement and can still approve the fact.
-  - **When** the owner restores a flagged fact that now contradicts a fact approved in the meantime,
+  - **When** the owner restores a flagged fact that now contradicts a fact of the same source approved in the meantime,
   - **Then** it stays flagged and hidden, and the owner sees the fact it contradicts.
 - AE18. **Covers R13, R18, R31, R51, R52.** A changed mark reaches another passage
   - **Given** three approved facts from *Theogony* 306, that "the maid with glancing eyes" is the mother of Orthus, Cerberus and the Hydra, where these words point to the name Echidna in 295,

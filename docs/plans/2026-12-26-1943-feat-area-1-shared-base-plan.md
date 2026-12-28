@@ -19,7 +19,7 @@ These words have the same meaning in all files. (session-settled: user-approved 
 | Work | One of the six texts, with its author, translator and source type. A translator's notes are a work of their own, if they are added later. |
 | Passage | Everything from one number in a work to the next, such as Apollodorus 1.8.3. It is reviewed as a unit and has one review file. |
 | Figure | A person, god, nymph, creature, group, category, place or thing, shared by all works. It holds only a label, a note, its types, whether it is male or female, and the categories it is part of; its names, parents and deeds are facts. |
-| Mark | Words at one place in a passage, and the figure they mean there. If unclear, it holds several candidates. |
+| Mark | Words at one place in a passage, their type, and the figure they mean there. If unclear, it holds several candidates. |
 | Fact | One thing a passage says about figures: a kind, its roles, a quote, a claim, "said by" and a review status. |
 | Kind | The sort of a fact, such as origin or death. It defines the roles, what facts are compared by, and when two of them are a conflict. |
 | Candidate kind | A note on an "other" fact that says which kind it may become later. |
@@ -28,9 +28,9 @@ These words have the same meaning in all files. (session-settled: user-approved 
 | Said by | Who makes the claim: the author of the work, an author it cites, a character who speaks, or someone unnamed. |
 | Event | Something that is told as a story, under one name, shared by all works. |
 | Account | One telling of an event in one work. It is a fact of the kind "event" and can cover several passages. |
-| Conflict | Two facts that answer the same question differently. It is computed, never stored. |
+| Conflict | Two facts that answer the same question differently, or origin facts that together make a figure its own ancestor. It is computed, never stored. |
 | Version | One answer to a question, with all facts that give this answer. It is computed from the conflicts, never stored. |
-| Possible conflict | Two sources give different answers, and each of them gives only one, but both could be true. A source is a work, or an older author it cites. It is computed, never stored. |
+| Possible conflict | Two sources give different answers, and each of them gives only one, but both could be true. How characters count is described in "Characters as sources". It is computed, never stored. |
 
 - "Passage" is never called "paragraph".
 - "Kind" is only for facts, "type" for everything else, such as works, figures and marks.
@@ -49,6 +49,15 @@ These rules say how the parts above are connected. (session-settled: user-approv
 4. If you cannot decide which figure the words stand for, the mark lists all possible figures instead of one. It is then an unclear mark.
 5. The same figure can be meant by many marks, in every work.
 6. If the words of a mark do not name the figure, the mark points to another mark that shows who it is. That mark can stand in the same passage or an earlier one. In Apollodorus 1.8.3, "her brothers" points to "the sons of Thestius". A mark either points to another mark or holds the figure itself, never both, so a corrected name reaches every mark that points to it (AE18). If no passage names the figure, the mark holds the figure itself.
+
+Each mark has one of these types. Claude proposes it, and the owner confirms it with the passage.
+
+| Type of mark | Example |
+|---|---|
+| Name | "Ocypetes" (*Theogony* 265); also another name, such as "Cytherea", and the name of a group, a people or a place |
+| Family description | "the sons of Thestius" (Apollodorus 1.8.3) |
+| Other description | "the maid with glancing eyes" (*Theogony* 306), "a white foam" (*Theogony* 176) |
+| Pronoun | "he", "her" |
 
 **Facts**
 
@@ -164,7 +173,7 @@ Every fact has one of these kinds. (session-settled: user-directed — chosen ov
 | Name or epithet | Another name of a figure, or the reason for a name. | "Cytherea because she reached Cythera" (*Theogony* 176) |
 | Other | An action or a relation that fits no other kind, with its original wording. | "Atalanta was the first to shoot the boar in the back with an arrow" (Apollodorus 1.8.2) |
 
-In the tables of roles below, "a group" also means a category.
+In the tables of roles below, "a group" also means a category. A group in a role also says whether the fact holds for every member, see "Groups and their members".
 
 ### Roles of origin
 
@@ -233,7 +242,7 @@ A fact of the kind "event" is an account.
 | Place | marks | can be empty |
 | Facts | the facts of this account, in the order of the text | a fact can stand in several accounts, because an account only points to it |
 
-- The participants are not stored. They are all figures in the facts of the account, and all members of the groups in them.
+- The participants are not stored. They are the figures and groups that the facts of the account name. An answer can add a list of the members of a group, but does not say that each of them was there.
 - A story gets an event if at least two facts belong together as one story, and the owner would ask for it by a name. A death with no story around it stays a single fact.
 - "Part of" is our own order, not a claim of a text, so it stands in the file of the event and is not a fact. The fight with the Nemean lion is part of the labours of Hercules.
 - Two accounts of one event are compared fact by fact. The accounts themselves are never a conflict.
@@ -246,6 +255,8 @@ Two origin facts about the same child are a conflict if one of these is true:
 1. Both name a father, and the two have no figure in common. "Nobody" against any figure also counts. The same holds for the mother.
 2. One fact says what the child arose from or who made it, and names no parent, while the other names a parent. This does not count if the thing is that parent or belongs to that parent.
 3. Neither fact names a parent, and they name different things or different makers, with nothing in common.
+
+Origin facts about different children are a conflict if together they make a figure its own ancestor. This can take more than two facts, from several sources. If the same source says all of them, R28 holds them back.
 
 - An empty role is never a conflict.
 - A thing belongs to a figure if its words contain a mark that means this figure. In "the top of his head" (Apollodorus 1.3.6), "his" means Zeus. "A white foam" (*Theogony* 176) contains no such mark.
@@ -272,10 +283,11 @@ Two marriages or two transformations are a possible conflict if two sources give
 |---|---|---|
 | Place | same passage, different sources, same figure and link | two sources name one different place each, for the same figure and link |
 | Kingship | same passage, different sources, same ruler | none |
-| Handover | same passage, different sources, same thing and same receiver, different giver | two works name a different giver for the same thing and the same receiver |
+| Handover | same passage, different sources, same thing and same receiver, different giver | two sources name one different giver each, for the same thing and the same receiver |
 | Number | same figures and same thing counted, different number, "which ones" empty in both, and only one answer can be true | the same, but "which ones" is filled in one of them |
 | Name or epithet | same passage, different sources, same figure | none |
-| Membership, other | none | none |
+| Membership | a stated and a denied membership of the same figure in the same group | none |
+| Other | none | none |
 
 - For children, sons, daughters, ships and body parts, only one answer can be true. For age, duration and value, several can: Achilles at nine and at fifteen is no conflict (AE5), and the same thing can be worth more at another time or to someone else.
 - "Which ones" is filled only if the number counts a part. Priam had fifty sons, and "nineteen were born to me of the self-same womb" (*Iliad* 24.485) counts a part of them. In "six lusty sons" (*Iliad* 24.596), "lusty" describes all of them, so the role stays empty. If it is unsure whether a word picks out a part, the role is filled.
@@ -339,15 +351,39 @@ The model can grow if something notable comes up during annotation:
 
 ### Groups and their members
 
-What a fact says about a group holds for every member, unless a fact denies it for that member. This is not true for a category.
+Each group in a role of a fact says whether the fact holds for every member of it: yes or no. It is "no", unless the words show it and the owner confirms it with the passage. If it is "no", the app concludes nothing about single members.
 
-- Example: Hercules "slew Neleus and his sons, except Nestor" (Apollodorus 2.7.3). This gives a death of "the sons of Neleus" with the killer Hercules, and a denied death of Nestor with the killer Hercules.
-- The members come from membership and origin facts. Apollodorus 1.9.9 names Taurus as a son of Neleus, so "Who killed Taurus?" is answered with both quotes.
-- The rule is not used for numbers, names and origins of the group itself, such as "seven sons".
+- **Yes:** Hercules "slew Neleus and his sons, except Nestor" (Apollodorus 2.7.3).
+- **No:** "Orpheus restrained the Argonauts" at the Sirens (Apollodorus 1.9.25). Tiphys is an Argonaut, but he had already died (1.9.23).
+
+A group with "yes" can also hold an exception and a list of members. All three stand at the group they describe:
+
+```yaml
+f3:
+  kind: death
+  who-died: { group: m5, every-member: true, except: [m6], members: { passage: ap-1.9.9, source: author } }
+  killer: [m1]
+  quote: "he slew Neleus and his sons, except Nestor"
+  claim: stated
+```
+
+**Exceptions.** An exception is part of the fact and not a fact of its own, so both are approved, flagged and rejected together. It says only that the figure is left out of this one fact. The Lemnian women "murdered their fathers and husbands", except Thoas (Apollodorus 1.9.17). Later they "put him to death" (3.6.4), and this is no conflict.
+
+**Members.** Claude proposes the list, from the same work, and the owner picks and confirms it with the passage. It is stored as a passage and a source, and means every member that this passage names, said by this source.
+
+- Apollodorus 1.9.9 names Taurus as a son of Neleus, so "Who killed Taurus?" is answered with both quotes.
+- One work can contain several versions. Apollodorus lists Hercules among the Argonauts (1.9.16), and Herodorus denies it (1.9.19). For the children of Niobe, one passage has a list by Apollodorus and names by Telesilla (3.5.6).
+- A member that is added to the passage later counts at once.
+- Without a list, the app concludes nothing about single members.
+
+**Two groups in one fact.** Each has its own exception: "they slew their bridegrooms as they slept, all but Hypermnestra; for she saved Lynceus" (Apollodorus 2.1.5). Hypermnestra stands at the killers, Lynceus at the dead. The app replaces only one group by its members at a time. It can say that Idas was killed by the daughters of Danaus, but never by which of them.
+
+The rule is not used for memberships, for numbers, names and origins of the group itself, such as "seven sons", and not for categories.
 
 ### Versions
 
 - Two facts that are a conflict belong to different versions.
+- A line of ancestors or descendants never contains the same figure twice. The app stops at the fact that would bring a figure back, and shows this fact and its source as a conflict. All these facts stay approved. The same holds for results worked out from a line, such as half-bloods.
 - A fact that says less supports every version it fits, with a note on what it leaves out. For Helen's origin, "the daughter of Zeus" (*Iliad* 3.421) supports both Zeus and Leda, and Zeus and Nemesis (Apollodorus 3.10.7), with the note "names only the father".
 
 ## Claim
@@ -362,7 +398,7 @@ Every fact is one of four:
 Rules:
 
 - Trees and counts use only stated facts.
-- A denied fact is a conflict with a stated fact of the same kind that has the same figures in the same roles. The stated fact may name more figures.
+- A denied fact is a conflict with a stated fact of the same kind that has the same figures in the same roles. The stated fact may name more figures. This does not hold for "other" facts: they have no fixed roles, so the app cannot know whether two of them speak about the same action.
 - A lie is never compared. An answer shows it only as what the character claims.
 - A foretold fact is never a conflict. An answer says that it was foretold.
 - If a passage denies something and gives its own answer, only this answer becomes a fact. "Perieres was not the son of Aeolus but of Cynortas" (Apollodorus 1.9.5) gives the origin with Cynortas.
@@ -378,9 +414,21 @@ Rules:
 
 - Two facts are "said by different people" if their cited author or their speaker differs. If no cited author is given, the author of the work says it himself.
 - An alternative that the author gives with only "or" counts as said by someone else, and the word "or" stands as its cited author. Example: Hippolyte was killed "by her ally Penthesilia, or by Theseus" (Apollodorus E.5.2).
+- A source is the work, the author it cites and the character who speaks. Two facts have the same source if all three are the same. "Some say" in two different passages is never the same source, because nobody knows who is meant.
+- **Characters as sources.** For a possible conflict, a work counts together with all its characters: it "gives only one answer" if nobody in it gives another. This holds for marriages, transformations, places and handovers. For a conflict in one passage, for opposite facts (R28) and for lists of members, each character counts separately. Cited authors always count separately. Example: in the *Iliad*, the herald calls Helen "the wedded wife of glorious Menelaus" (7.379), and she says "my husband is godlike Alexander" (24.760). The poem names two husbands, so there is no possible conflict.
 - The list of authors is separate from the list of figures. An entry says which of our works the author wrote. Unnamed sources are not in the list.
 - A cited claim and the author's own text are always two facts and are never merged. An answer calls them "Homer, according to Apollodorus" and "Homer, *Iliad*".
-- For each claim of a cited author who also wrote one of our works, the app computes whether our text agrees, differs or does not contain it. "Does not contain it" is certain only when that work is fully annotated.
+- For each claim of a cited author who also wrote one of our works, the app compares our text with it. A cited name is compared with the confirmed marks of the type "name" for the same figure. For a different name, an answer says "our translation has Ocypetes", because the difference can come from the translator.
+
+| In our text of the cited author | Result |
+|---|---|
+| A confirmed name or an approved fact says the same | agrees |
+| It says something else, and the work is fully annotated | differs |
+| It says something else, but the work is not finished | differs so far |
+| Nothing about it, and the work is fully annotated | does not contain it |
+| Nothing about it, and the work is not finished | not known yet |
+
+These examples assume that our text is fully annotated:
 
 | Apollodorus cites | Our text | Result |
 |---|---|---|
@@ -432,12 +480,13 @@ These places are known:
 
 ```yaml
 passage: ap-1.3.5
+confirmed: true
 marks:
-  m1: { words: "Hera", figure: hera, after: "gave birth" }
-  m2: { words: "Hephaestus", figure: hephaestus, before: "gave birth to" }
-  m3: { words: "he", named-by: m2, before: "according to Homer", after: "was one of" }
-  m4: { words: "her", named-by: m1, before: "was one of", after: "children by Zeus" }
-  m5: { words: "Zeus", figure: zeus, before: "her children by" }
+  m1: { words: "Hera", type: name, figure: hera, after: "gave birth", status: confirmed }
+  m2: { words: "Hephaestus", type: name, figure: hephaestus, before: "gave birth to", status: confirmed }
+  m3: { words: "he", type: pronoun, named-by: m2, before: "according to Homer", after: "was one of", status: confirmed }
+  m4: { words: "her", type: pronoun, named-by: m1, before: "was one of", after: "children by Zeus", status: confirmed }
+  m5: { words: "Zeus", type: name, figure: zeus, before: "her children by", status: confirmed }
 facts:
   f1:
     kind: origin
@@ -457,6 +506,8 @@ facts:
     said-by: { author: homer }
     status: proposed
 ```
+
+An unclear mark lists its candidates, such as "she" in *Theogony* 295: `m1: { words: "she", type: pronoun, candidates: [ceto, callirrhoe], status: left-open }`.
 
 The names of the fields can still change in the detailed design.
 
@@ -489,7 +540,7 @@ The names of the fields can still change in the detailed design.
 |---|---|---|
 | Proposed | extracted, but not confirmed by the owner, or changed since the owner confirmed it (R51) | no |
 | Approved | the owner confirmed it | yes |
-| Rejected | wrong; kept, so that a new extraction does not propose it again (R34) | no |
+| Rejected | wrong; kept, so that a new extraction of this passage does not propose it again (R34) | no |
 | Left open | the owner read it and cannot decide (R31) | no |
 | Flagged | the owner reported a mistake, with a note (R32) | no, until the owner fixes, rejects or restores it |
 
@@ -500,11 +551,34 @@ The names of the fields can still change in the detailed design.
 | Proposed | not confirmed by the owner |
 | Confirmed | the owner confirmed it |
 | Left open | an unclear mark that the owner read and could not decide (R53) |
+| Rejected | the words need no mark; kept, so that a new extraction does not propose it again (R34). No approved fact can rest on it (R51). |
 
 - One confirmation covers all marks and facts of a passage. The list shows the marks with their figures, also those that no fact uses.
-- Whether a passage is finished is not stored. The app works it out from these states (R31).
-- A new proposal is the same fact if the passage, the kind, the claim, "said by" and all figures, numbers and entries in its roles are the same. If only the exact words or the quote differ, the app shows the proposal next to the old fact and does not hide it.
+- The field "confirmed" in the passage file says that the owner has confirmed the passage at least once. It is needed for passages without marks and facts, such as *Iliad* 7.285. In the example above, `f2` was changed after that, so it is proposed again.
+- Whether a passage is finished is not stored. The app works it out from this field and the states (R31).
 - The state in the file alone is not enough for an approval. How the app checks that the owner confirmed it is topic 5 in [area 3](2026-12-26-1943-feat-area-3-claude-session-review-plan.md).
+
+**When extraction runs again.**
+
+- **Place of a mark:** its passage and where its words stand there. The neighbouring words only help to find the place, so they are not compared.
+- **Meaning of a mark:** its type and the figure it finally leads to. For an unclear mark, all its candidates count, in any order.
+- **Content of a fact:** its passage, kind, claim, "said by", and the figures, numbers and entries in its roles.
+- **Settings of a group:** "every member", the exception and the list of members.
+
+| The extraction proposes | Result |
+|---|---|
+| A mark at the same place with the same meaning | nothing, it is the same mark |
+| A mark at the same place with another type, figure or set of candidates | a suggested correction |
+| A mark with a few words more or less that means the same figure, such as "white-armed Hera" and "Hera" | a suggested correction |
+| A mark at another place, also inside another mark with another figure, such as "Thestius" in "the sons of Thestius" | a new mark, proposed |
+| A fact with the same content and the same settings, words and quote | nothing, it is the same fact |
+| A fact with the same content, but other settings, exact words or another quote | a suggested correction, also if the old fact was rejected |
+| A fact with other content | a new fact, proposed |
+
+A suggested correction changes nothing by itself. It is shown next to the old mark or fact, whose state and approvals stay as they are.
+
+- **The owner accepts it:** the change goes through the same steps as every correction (R18, R51, R52).
+- **The owner rejects it:** it is saved at the mark or fact, so it is not shown again (R34). If the owner corrects something, the old version is saved in the same way: `rejected: [{ figure: zeus }]`.
 
 **Saving a decision.**
 
@@ -549,7 +623,7 @@ The session for this area can extend the list.
 - **A different telling cited inside a work is a separate account.** Example: Apollodorus 1.8.3 tells Meleager's death a second time with "But some say". (session-settled: user-directed — chosen over one account per work that holds both tellings) Governs R17, R19.
 - **A fact covers one child, one figure that died, one transformed figure, one member or one couple, depending on its kind, and comes from one passage.** The 14 children in Apollodorus 3.5.6 are 14 origin facts, and the same parentage in another passage is another fact. A group that the text names only as a group counts as one figure. Only an account can cover several passages. (session-settled: user-directed — chosen over one fact per list, and over a shared block with one line per child: each child is approved, flagged and compared alone) Governs R14, R17, R20.
 - **Every family description gets a mark.** A family description names a figure by a relative, such as "her brothers" or "the son of Peleus". Other descriptions and pronouns are marked only where a fact depends on them. (session-settled: user-directed — chosen over marking family descriptions only where a fact depends on them, and over marking every description and pronoun now, which is deferred) Governs R13.
-- **A passage that tells a parentage always gives an origin fact; words that only name a figure give one only once per work.** Words only name a figure if its name can replace them and the sentence still says the same: "The son of Peleus went his way to his huts" (*Iliad* 1.303). They give a fact only if the work has no fact yet, approved or rejected, for the same child and the same parent. "By whom he had two sons, Peleus and Telamon" (Apollodorus 3.12.6) tells a parentage. (session-settled: user-directed — chosen over a fact in every passage with such words, and over no facts from words that only name a figure) Governs R14, R16, R20.
+- **A passage that tells a parentage always gives an origin fact; words that only name a figure give one only once per work.** Words only name a figure if its name can replace them and the sentence still says the same: "The son of Peleus went his way to his huts" (*Iliad* 1.303). They give a fact only if the work has no approved fact yet for the same child and the same parent. A rejection counts only for its own passage. If the approved fact is rejected later, the app offers another place with such words. This holds for everything that gives a fact only once per work, also epithets, siblings and words for a category. "By whom he had two sons, Peleus and Telamon" (Apollodorus 3.12.6) tells a parentage. (session-settled: user-directed — chosen over a fact in every passage with such words, over no facts from words that only name a figure, and over rejections that count for the whole work) Governs R14, R16, R20.
 - **Things are in the list of figures, with the type "thing".** "A white foam" (*Theogony* 176) and "the white foam of thy sea" (Ovid 4.581) are marks that mean the same entry, "foam". A thing gets a mark only where a fact needs it. (session-settled: user-directed — chosen over exact words only, and over exact words with a label in the fact) Governs R13, R16.
 - **An "other" fact can carry a candidate kind from a short list.** (session-settled: user-directed — chosen over no note, and over making sibling, union, death and kingship kinds right away) Governs R14, R15.
 - **A role can say "nobody".** Apollodorus 1.3.5 gives two answers about the father of Hephaestus: nobody, and according to Homer, Zeus. (session-settled: user-directed — chosen over leaving the role empty: empty and "nobody" mean different things) Governs R16, R21.
@@ -560,20 +634,23 @@ The session for this area can extend the list.
 - **One kind covers every death, with or without a killer.** Example: Zetes and Calais "met their end in chasing the Harpies; but according to Acusilaus, they were killed by Hercules in Tenos" (Apollodorus 3.15.2). (session-settled: user-directed — chosen over a kind for killings only, with other deaths as "other" facts) Governs R14, R21.
 - **Union without a marriage stays a candidate kind.** (session-settled: user-directed — chosen over widening marriage to every union) Governs R14, R20.
 - **Something nameless that becomes new figures is an origin; a figure that changes is a transformation.** (session-settled: user-directed — chosen over deciding by the verb in the translation) Governs R14, R20.
-- **Two works that each give one different answer are a "possible conflict" if several answers can be true.** The source of a fact is known, but no text says whether Charis, Aglaea and Aphrodite are versions or several marriages of Hephaestus. (session-settled: user-directed — chosen over not showing such cases, over the owner settling each one, and over calling every difference a conflict) Governs R20, R21.
+- **Two sources that each give one different answer are a "possible conflict" if several answers can be true.** The source of a fact is known, but no text says whether Charis, Aglaea and Aphrodite are versions or several marriages of Hephaestus. (session-settled: user-directed — chosen over not showing such cases, over the owner settling each one, and over calling every difference a conflict) Governs R20, R21.
 - **A disguise is a transformation.** (session-settled: user-directed — chosen over an "other" fact with the candidate kind "disguise") Governs R14.
 - **A place fact says with an entry from a short list how the figure is linked to the place.** The entry can stay empty. (session-settled: user-directed — chosen over storing only the exact words) Governs R14, R21.
 - **Kingship is a kind of its own.** (session-settled: user-directed — chosen over "rules" as a link to a place, with "other" facts where no place is named) Governs R14.
 - **What a number counts comes from a short list, and an extra role says if it counts only a part.** (session-settled: user-directed — chosen over the exact words, over entries in the list of figures, and over the short list without the extra role) Governs R14, R21, R22.
 - **A journey is not a place fact.** (session-settled: user-directed — chosen over a place fact for every "came to") Governs R14.
-- **A fact notes the speaker if a character says it.** Example: "The father that begat me is … Peleus, son of Aeacus" (*Iliad* 21.182) is said by Achilles. For the rule that a source gives only one answer, the source remains the work. (session-settled: user-directed — chosen over noting only the work, and over no facts from speeches) Governs R19.
+- **A fact notes the speaker if a character says it.** Example: "The father that begat me is … Peleus, son of Aeacus" (*Iliad* 21.182) is said by Achilles. When the characters of a work count separately is described in "Characters as sources". (session-settled: user-directed — chosen over noting only the work, and over no facts from speeches) Governs R19.
 - **A fact can be stated, denied or a lie.** (session-settled: user-directed — chosen over "other" facts with a candidate kind, and over not storing denials and lies as facts) Governs R19, R20, R21.
 - **Cited authors are entries in a list of authors, and each citation is checked against our text.** (session-settled: user-directed — chosen over exact words, and over the list without the check: Homer cited in Apollodorus and Homer in our texts must be told apart) Governs R19, R21.
 - **An account stores "what happened" as a list of its facts in the order of the text.** (session-settled: user-directed — chosen over only the passages, and over a short summary) Governs R17, R20.
 - **A "some say" becomes a second account if two or more facts differ.** If only one fact differs, both facts stand in the same account, each with its "said by": "Prometheus or, as others say, Hephaestus, smote the head of Zeus with an axe" (Apollodorus 1.3.6). (session-settled: user-directed — chosen over always a second account, and over deciding each time) The owner may rethink this rule once real annotating has started. Governs R17, R19.
 - **The participants of an account are computed from its facts.** (session-settled: user-directed — chosen over a list of participants stored in the account) Governs R17, R20.
 - **An event can be part of one larger event.** (session-settled: user-directed — chosen over a flat list of events) Governs R17.
-- **A group with an exception is one fact for the group and a denied fact for the exception.** (session-settled: user-directed — chosen over one fact for each member, and over only the group) Governs R20, R24.
+- **A group with an exception is one fact, and the exception stands at the group.** (session-settled: user-directed — chosen over a separate denied fact, with or without a link to the group fact, over one exception for the whole fact, over one fact for each member, and over only the group) Governs R20, R24.
+- **Each group in a fact says whether the fact holds for every member.** (session-settled: user-directed — chosen over deciding it by kind, and over never concluding anything about members) Governs R17, R24.
+- **The owner picks the list of members for each group that needs one.** (session-settled: user-directed — chosen over taking all members from the same work and source, and over only the members named in the account) Governs R19, R24.
+- **The picked list is stored as a passage and a source.** (session-settled: user-directed — chosen over the IDs of the member facts, and over a separate list with a name) Governs R19, R35.
 - **A fact that says less supports every version it fits.** (session-settled: user-directed — chosen over a version of its own, and over showing it apart from the versions) Governs R21.
 - **A translator's notes are a work of their own, and each note says which passage it comments on.** Nothing is built for this now. (session-settled: user-approved — it follows from R55) Governs R55.
 - **Figures with the same name are told apart by a short note, and the app suggests the father for it.** The father alone cannot identify a figure: Io has three, depending on the source (Apollodorus 2.1.3). (session-settled: user-directed — chosen over only the label, and over invented unique labels) Governs R13, R26.
@@ -600,6 +677,11 @@ The session for this area can extend the list.
 - **A price is part of a handover, and a worth without a sale is a number.** (session-settled: user-directed — chosen over storing only the value as a number, and over a candidate kind) Governs R14, R22.
 - **A rule decides which objects get an entry.** (session-settled: user-directed — chosen over an entry for every object in a fact, and over deciding each time) Governs R13.
 - **Only captives, slaves and prizes are handed over; an abduction is an "other" fact with a candidate kind.** (session-settled: user-directed — chosen over a handover for every person who is given or taken) Governs R14, R15.
+- **A passage file says whether the owner has confirmed the passage.** (session-settled: user-directed — chosen over no field, and over storing that the passage is finished) Governs R31, R35.
+- **Each mark has a type, and cited names are compared with the marks of the type "name".** (session-settled: user-directed — chosen over showing both quotes without a result) Governs R13, R19.
+- **A loop of origins is a conflict and never stands in one line of ancestors.** (session-settled: user-approved — chosen over holding back opposite facts from different sources) Governs R16, R21.
+- **For a possible conflict, the characters count together with their work; in one passage, each counts separately.** (session-settled: user-directed — chosen over counting them always with the work, and over counting them always separately) Governs R19, R21.
+- **A different proposal for an existing mark or fact is a suggested correction, and a rejected one is saved.** (session-settled: user-approved — chosen over a rule for facts only that ignores the settings of a group) Governs R13, R34, R51.
 - **The model can be extended if something notable comes up during annotation.** (session-settled: user-directed) Governs R15.
 - **What a passage tells about a name always gives a fact; an epithet gives one only once per work.** "The Pythian priestess then first called him Hercules, for hitherto he was called Alcides" (Apollodorus 2.4.12) tells about a name. "Swift-footed" is an epithet. Another name, such as Juno for Hera, needs no fact, because the mark already means Hera. (session-settled: user-directed — chosen over a fact for every epithet in every passage, and over no facts for epithets) Governs R14, R20.
 
@@ -618,7 +700,7 @@ The session for this area can extend the list.
 - R54. Each work has a source type: narrative poetry (*Iliad*, *Odyssey*, *Metamorphoses*), handbook (*Bibliotheca*), cosmology (*Theogony*) or hymn (*Homeric Hymns*). References and comparisons show the type, and an answer can use it to describe a disagreement, such as "the handbook says X, the poets say Y". The type never decides which version is right, and it describes the work that was read, not an older author that work cites.
 - R55. A source that comments on another work can be added later without changing existing texts, marks or approvals. A fact read in a translator's footnote is credited to that translator and to any ancient author the note cites, never to the work the note is about.
 - R20. Each fact is stored once, and trees, counts and conflicts are computed from the facts.
-- R21. A conflict is two different answers to the same question; naming different parents in different roles, or saying less than another source, is not a conflict.
+- R21. A conflict is two different answers to the same question, or origins that together make a figure its own ancestor; naming different parents in different roles, or saying less than another source, is not a conflict.
 
 **Numbers**
 
@@ -673,7 +755,7 @@ Examples in other files that also cover this area: AE11 in [area 2](2026-12-26-1
 
 **Deferred to Planning: technical design, to be settled with the owner one topic at a time**
 
-The owner called the model (topics 2 to 4) final on 2026-12-28. It can still grow, see "Extending the model".
+The owner called the model (topics 2 to 4) final on 2026-12-28, and changed it on the same day after a review: groups, sources, rejections, names, confirmed passages, loops in the family tree and repeated extraction. It can still grow, see "Extending the model".
 
 - Topic 1. Platform: Java, Spring Boot and Spring AI versions, and whether Spring AI is needed at all.
 - Topic 2 is settled, see "Positions in the Texts". Before anything is annotated, the suspicious places are compared with the source.
